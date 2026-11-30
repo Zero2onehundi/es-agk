@@ -22,7 +22,7 @@ a{color:#ED1C24;text-decoration:none}a:hover{color:#b8141a}
 .hnav{display:flex;gap:22px;font-size:14px}.hnav a{color:#0f0f0f}.hphone{font-size:16px;font-weight:700;color:#191921;white-space:nowrap}
 .crumbs{font-size:13px;color:#5b5b63;padding:18px 0 4px}.crumbs a{color:#5b5b63}.crumbs a:hover{color:#ED1C24}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;padding:18px 0 40px;align-items:start}
-.photo{background:#f3f5f2;box-shadow:0 0 45px rgba(0,0,0,.10)}.photo img{width:100%;height:auto;display:block}
+.photo{background:#f3f5f2;box-shadow:0 0 45px rgba(0,0,0,.10)}.photo img{width:100%;height:auto;display:block}.gal{position:relative}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.track img{flex:0 0 100%;scroll-snap-align:start}.gal .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;color:#191921}.gal .prev{left:10px}.gal .next{right:10px}.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}.thumbs button{flex:0 0 76px;padding:0;border:2px solid transparent;background:#f3f5f2;cursor:pointer}.thumbs button.on{border-color:#ED1C24}.thumbs img{width:100%;height:auto;display:block}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}.lead{font-size:16px;color:#45454d;line-height:1.55;margin:0 0 18px}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;color:#03953F;margin-bottom:10px}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #e4e6e6;margin:0 0 20px}
@@ -57,7 +57,12 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 <main class="wrap">
 <div class="crumbs"><a href="/">Головна</a> › <a href="/catalog?cat=inv">Гібридні інвертори</a> › Hoymiles HIT-6L-G3</div>
 <section class="hero">
-<div><div class="photo"><img src="/product/img/hit-led.jpg" alt="Hoymiles HIT-6L-G3" width="1000" height="800"></div></div>
+<div><div class="photo gal"><div class="track" id="track"><img src="/product/img/hit-led.jpg" alt="Hoymiles HIT-6L-G3 — фото 1" width="1000" height="800"><img src="/product/img/hit-4.jpg" alt="Hoymiles HIT-6L-G3 — фото 2" width="1000" height="800" loading=lazy><img src="/product/img/hit-5.jpg" alt="Hoymiles HIT-6L-G3 — фото 3" width="1000" height="800" loading=lazy><img src="/product/img/hit-6.jpg" alt="Hoymiles HIT-6L-G3 — фото 4" width="1000" height="800" loading=lazy></div><button type="button" class="nav prev" aria-label="Попереднє фото">‹</button><button type="button" class="nav next" aria-label="Наступне фото">›</button></div><div class="thumbs" id="thumbs"><button type="button" data-i="0" class=on><img src="/product/img/hit-led.jpg" alt="" width="100" height="80" loading="lazy"></button><button type="button" data-i="1"><img src="/product/img/hit-4.jpg" alt="" width="100" height="80" loading="lazy"></button><button type="button" data-i="2"><img src="/product/img/hit-5.jpg" alt="" width="100" height="80" loading="lazy"></button><button type="button" data-i="3"><img src="/product/img/hit-6.jpg" alt="" width="100" height="80" loading="lazy"></button></div><script>(function(){var t=document.getElementById('track'),b=[].slice.call(document.querySelectorAll('#thumbs button'));
+function go(i){i=Math.max(0,Math.min(b.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}
+function cur(){return Math.round(t.scrollLeft/t.clientWidth)}
+b.forEach(function(x){x.onclick=function(){go(+x.dataset.i)}});
+document.querySelector('.gal .prev').onclick=function(){go(cur()-1)};document.querySelector('.gal .next').onclick=function(){go(cur()+1)};
+t.addEventListener('scroll',function(){var c=cur();b.forEach(function(x,i){x.classList.toggle('on',i===c)})},{passive:true});})();</script></div>
 <div>
 <span class="tag">ГІБРИДНІ ІНВЕРТОРИ · Hoymiles</span>
 <h1>Гібридний інвертор Hoymiles HIT-6L-G3 — 6 кВт, трифазний, без дисплея</h1>
