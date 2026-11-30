@@ -211,7 +211,7 @@ items:
     currency: UAH
     slug: hibattery-4020-xm
   - name: Hoymiles HiBattery HB-4020-S
-    status: order
+    status: fast
     qty: 1
     price: 49999
     currency: UAH
