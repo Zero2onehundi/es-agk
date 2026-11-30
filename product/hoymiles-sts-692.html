@@ -22,7 +22,7 @@ a{color:#ED1C24;text-decoration:none}a:hover{color:#b8141a}
 .hnav{display:flex;gap:22px;font-size:14px}.hnav a{color:#0f0f0f}.hphone{font-size:16px;font-weight:700;color:#191921;white-space:nowrap}
 .crumbs{font-size:13px;color:#5b5b63;padding:18px 0 4px}.crumbs a{color:#5b5b63}.crumbs a:hover{color:#ED1C24}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;padding:18px 0 40px;align-items:start}
-.photo{background:#f3f5f2;box-shadow:0 0 45px rgba(0,0,0,.10)}.photo img{width:100%;height:auto;display:block}
+.photo{background:#f3f5f2;box-shadow:0 0 45px rgba(0,0,0,.10)}.photo img{width:100%;height:auto;display:block}.gal{position:relative}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.track img{flex:0 0 100%;scroll-snap-align:start}.gal .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;color:#191921}.gal .prev{left:10px}.gal .next{right:10px}.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}.thumbs button{flex:0 0 76px;padding:0;border:2px solid transparent;background:#f3f5f2;cursor:pointer}.thumbs button.on{border-color:#ED1C24}.thumbs img{width:100%;height:auto;display:block}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}.lead{font-size:16px;color:#45454d;line-height:1.55;margin:0 0 18px}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;color:#03953F;margin-bottom:10px}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #e4e6e6;margin:0 0 20px}
@@ -33,7 +33,7 @@ h1{font-size:30px;line-height:1.2;margin:0 0 10px}.lead{font-size:16px;color:#45
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 18px;font-weight:700;font-size:14px;color:#fff;border-radius:2px}
 .btn:hover{color:#fff;filter:brightness(.92)}.b-red{background:#ED1C24;box-shadow:0 8px 22px rgba(237,28,36,.25)}.b-tg{background:#2AABEE}.b-vb{background:#7360F2}.b-wa{background:#25D366}
-.pdf{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#03953F;border:1px solid #03953F;padding:9px 12px}
+.docgrp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:13px;font-weight:700;color:#03953F}.docgrp span{display:inline-flex;align-items:center;gap:6px}.pdf{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#03953F;border:1px solid #03953F;padding:9px 12px}
 .sec{padding:34px 0;border-top:1px solid #eceeee}.sec h2{font-size:22px;color:#ED1C24;font-weight:500;letter-spacing:.02em;margin:0 0 18px}
 table.spec{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}
 table.spec td,table.spec th{padding:9px 12px;border-bottom:1px solid #e4e6e6;text-align:left;vertical-align:top}
@@ -49,6 +49,15 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .ftr{background:linear-gradient(#fcfcfc,#edeeee);border-top:3px solid #ED1C24;margin-top:30px}.ftr .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:90px;font-size:13px;color:#5b5b63;flex-wrap:wrap}
 .fab{position:fixed;right:14px;bottom:14px;display:none;flex-direction:column;gap:10px;z-index:9}.fab a{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 12px/1 Arial;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:22px}.hnav{display:none}h1{font-size:24px}.lead-form{grid-template-columns:1fr}.fab{display:flex}.brand img{width:120px}.brand i{display:none}}
+
+.adv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 0}
+.adv div{border:1px solid #e4e6e6;padding:16px 14px;display:flex;flex-direction:column;gap:6px;background:#fafbfa}
+.adv svg{color:#03953F}.adv b{font-size:16px;color:#191921}.adv span{font-size:13px;color:#5b5b63}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cmp a{border:1px solid #e4e6e6;display:flex;flex-direction:column;color:#191921;text-decoration:none;background:#fff}
+.cmp a:hover{border-color:#ED1C24}.cmp img{width:100%;aspect-ratio:5/4;object-fit:cover;background:#F3F5F2}
+.cmp .t{padding:10px 12px 14px}.cmp b{display:block;font-size:15px}.cmp span{font-size:13px;color:#5b5b63}
+@media(max-width:760px){.adv{grid-template-columns:1fr 1fr}.cmp{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <header class="hdr"><div class="wrap">
 <a class="brand" href="/"><img src="/agk-logo.png" alt="AG&amp;K" width="150" height="48"><span><b>ENERGY SOLUTIONS</b><i>Сонячна енергія · накопичення</i></span></a>
@@ -72,11 +81,13 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 </div>
 <a class="pdf" href="/docs/Hoymiles_STS_Cabinet_UA.pdf" download><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg> Технічний паспорт (PDF, укр.)</a>
 </div></section>
+<section class='sec'><h2>ПЕРЕВАГИ</h2><div class='adv'><div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>≤ 20 мс</b><span>перемикання мережа/автономія</span></div><div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M5 6h14M3 12h18M5 18h14"/></svg><b>Мережа + генератор</b><span>керування джерелами</span></div><div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg><b>До 2–4 шаф</b><span>HoyUltra</span></div><div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><b>IP54</b><span>шафа для вулиці</span></div></div></section>
 <section class='sec'><h2>ІНШІ МОДЕЛІ СЕРІЇ</h2><div class='sib'><a href='/product/hoymiles-sts-436' class=''>HU-02-STS-436-02B</a><a href='/product/hoymiles-sts-692' class='on'>HU-02-STS-692-04B</a></div></section>
 <section class="sec"><h2>ТЕХНІЧНІ ХАРАКТЕРИСТИКИ</h2><table class="spec"><tbody><tr class='g'><td colspan='2'>Електричні параметри</td></tr><tr><td>Номінальна напруга</td><td>3/N/PE, 230/400 В або 220/380 В</td></tr><tr><td>Номінальний струм</td><td>1000 А</td></tr><tr><td>Потужність @400 В</td><td>692,8 кВА</td></tr><tr><td>Потужність @380 В</td><td>658,2 кВА</td></tr><tr><td>Частота</td><td>50/60 Гц</td></tr><tr><td>Час перемикання на резерв</td><td>≤ 20 мс</td></tr><tr class='g'><td colspan='2'>Загальні дані</td></tr><tr><td>Розміри (Ш × Г × В)</td><td>800 × 800 × 1600 мм</td></tr><tr><td>Маса</td><td>≈ 350 кг</td></tr><tr><td>Робоча температура</td><td>−30…+55 °C</td></tr><tr><td>Вологість</td><td>0–95%, без конденсації</td></tr><tr><td>Ступінь захисту</td><td>IP54</td></tr><tr><td>Охолодження</td><td>Природне</td></tr><tr><td>Зв&#x27;язок</td><td>DI, DO</td></tr></tbody></table>
 <p class="note">Дані — за технічним паспортом виробника. Виробник може змінювати характеристики без попередження.</p></section>
 <section class="sec txt"><h2>ОПИС</h2><p>Номінальний струм 1000 А і потужність 692,8 кВА при 400 В. Шафа приймає кілька джерел — сонячні інвертори, системи накопичення HoyUltra та дизель-генератор — і координує їхню спільну роботу.</p><p>Підтримуються активний і пасивний режими переходу, пуск під навантаженням і без нього, облік енергії всієї системи.</p></section>
 <section class="sec faq"><h2>ПИТАННЯ Й ВІДПОВІДІ</h2><details><summary>Яку шафу обрати?</summary><p>Залежить від струму вводу об&#x27;єкта: 630 А (436,5 кВА) або 1000 А (692,8 кВА). Підберемо за однолінійною схемою.</p></details></section>
+<section class='sec'><h2>СУМІСНІ ТОВАРИ</h2><div class='cmp'><a href='/product/hoyultra-261a-125kw'><img src='/product/img/hoy-1.jpg' alt='Hoymiles HoyUltra 261A HESS-261-2h' loading='lazy' width='500' height='400'><div class='t'><b>Hoymiles HoyUltra 261A HESS-261-2h</b><span>261 кВт·год, 125 кВт, рідинне охолодження</span></div></a><a href='/product/hoyultra-261a-100kw'><img src='/product/img/hoy-1.jpg' alt='Hoymiles HoyUltra 261A HESS-261-2h(99)' loading='lazy' width='500' height='400'><div class='t'><b>Hoymiles HoyUltra 261A HESS-261-2h(99)</b><span>261 кВт·год, 99,9 кВт, рідинне охолодження</span></div></a></div></section>
 <section class="sec" id="zapyt"><h2>ДІЗНАТИСЯ ЦІНУ HU-02-STS-692-04B</h2>
 <form class="lead-form" action="https://formsubmit.co/biuro@ag-k.eu" method="POST">
 <input type="hidden" name="_subject" value="Запит з сайту: Шафа комутації Hoymiles HU-02-STS-692-04B"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
