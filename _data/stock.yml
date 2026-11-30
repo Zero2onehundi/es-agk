@@ -1,0 +1,256 @@
+# Наявність і ціни. Редагується через Pages CMS (app.pagescms.org).
+# status: ua = в наявності в Україні; fast = відправка до 3 днів; order = під замовлення, 14 днів
+# price: число без пробілів (порожньо = «ціна за запитом»); currency: UAH або EUR
+items:
+  - slug: his-3l-g3s
+    name: "Hoymiles HIS-3L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-3-6l-g3s
+    name: "Hoymiles HIS-3.6L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-4-6l-g3s
+    name: "Hoymiles HIS-4.6L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-5l-g3s
+    name: "Hoymiles HIS-5L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-6l-g3s
+    name: "Hoymiles HIS-6L-G3S"
+    status: ua
+    qty: 10
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-8l-g3s
+    name: "Hoymiles HIS-8L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-5l-g3
+    name: "Hoymiles HIT-5L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-6l-g3
+    name: "Hoymiles HIT-6L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-8l-g3
+    name: "Hoymiles HIT-8L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-10l-g3
+    name: "Hoymiles HIT-10L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-12l-g3
+    name: "Hoymiles HIT-12L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-15l-g3
+    name: "Hoymiles HIT-15L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-17l-g3
+    name: "Hoymiles HIT-17L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-20l-g3
+    name: "Hoymiles HIT-20L-G3"
+    status: ua
+    qty: 5
+    price:
+    currency: UAH
+    note: ""
+  - slug: feb-powerx-w5
+    name: "FEB PowerX W5"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: feb-powerx-w16
+    name: "FEB PowerX W16"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: feb-hv5120-s1
+    name: "FEB HV5120-S1 + HVBOX-S1"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hms-600w-2t
+    name: "Hoymiles HMS-600W-2T"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hms-700w-2t
+    name: "Hoymiles HMS-700W-2T"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hms-800w-2t
+    name: "Hoymiles HMS-800W-2T"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hms-900w-2t
+    name: "Hoymiles HMS-900W-2T"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hms-1000w-2t
+    name: "Hoymiles HMS-1000W-2T"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-1920-ac
+    name: "Hoymiles HiBattery 1920 AC"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-4020-ac
+    name: "Hoymiles HiBattery HB-4020-AC"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-4020-acm
+    name: "Hoymiles HiBattery HB-4020-ACM"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-4020-x
+    name: "Hoymiles HiBattery HB-4020-X"
+    status: fast
+    qty: 1
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-4020-xm
+    name: "Hoymiles HiBattery HB-4020-XM"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hibattery-4020-s
+    name: "Hoymiles HiBattery HB-4020-S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoymiles-vas-7-g2
+    name: "Hoymiles VAS-7-G2"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoymiles-vat-11-g2
+    name: "Hoymiles VAT-11-G2"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoymiles-vat-22-g2
+    name: "Hoymiles VAT-22-G2"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoyultra-261a-100kw
+    name: "Hoymiles HoyUltra 261A HESS-261-2h(99)"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoyultra-261a-125kw-124
+    name: "Hoymiles HoyUltra 261A HESS-261-2h(124)"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoyultra-261a-125kw
+    name: "Hoymiles HoyUltra 261A HESS-261-2h"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoymiles-sts-436
+    name: "Шафа комутації Hoymiles HU-02-STS-436-02B"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hoymiles-sts-692
+    name: "Шафа комутації Hoymiles HU-02-STS-692-04B"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
