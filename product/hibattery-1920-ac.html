@@ -19,7 +19,9 @@ a{color:#ED1C24;text-decoration:none}a:hover{color:#b8141a}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
 .brand{display:flex;align-items:center;gap:16px;color:inherit}.brand img{width:150px;height:auto;display:block}
 .brand b{font-size:15px;letter-spacing:.06em;color:#03953F}.brand i{display:block;font-style:normal;font-size:12px;color:#5b5b63;margin-top:3px}
-.hnav{display:flex;gap:22px;font-size:14px}.hnav a{color:#0f0f0f}.hphone{font-size:16px;font-weight:700;color:#191921;white-space:nowrap}
+.hnav{display:flex;gap:22px;font-size:14px}.hnav a{color:#0f0f0f}.hphone{font-size:16px;font-weight:700;color:#191921;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.hdr{position:relative;z-index:20}.burger{display:none;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:0 9px;border:0;background:none;cursor:pointer}.burger span{display:block;height:2px;background:#ED1C24;transition:.2s}
+.hdr.open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}.hdr.open .burger span:nth-child(2){opacity:0}.hdr.open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 .crumbs{font-size:13px;color:#5b5b63;padding:18px 0 4px}.crumbs a{color:#5b5b63}.crumbs a:hover{color:#ED1C24}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;padding:18px 0 40px;align-items:start}
 .photo{background:#f3f5f2;box-shadow:0 0 45px rgba(0,0,0,.10)}.photo img{width:100%;height:auto;display:block}.gal{position:relative}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.track img{flex:0 0 100%;scroll-snap-align:start}.gal .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;color:#191921}.gal .prev{left:10px}.gal .next{right:10px}.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}.thumbs button{flex:0 0 76px;padding:0;border:2px solid transparent;background:#f3f5f2;cursor:pointer}.thumbs button.on{border-color:#ED1C24}.thumbs img{width:100%;height:auto;display:block}
@@ -48,7 +50,7 @@ table.spec th{background:#f3f5f2;font-size:13px}
 button.btn{border:0;cursor:pointer;font-family:inherit}
 .ftr{background:linear-gradient(#fcfcfc,#edeeee);border-top:3px solid #ED1C24;margin-top:30px}.ftr .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:90px;font-size:13px;color:#5b5b63;flex-wrap:wrap}
 .fab{position:fixed;right:14px;bottom:14px;display:none;flex-direction:column;gap:10px;z-index:9}.fab a{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 12px/1 Arial;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-@media(max-width:900px){.hero{grid-template-columns:1fr;gap:22px}.hnav{display:none}h1{font-size:24px}.lead-form{grid-template-columns:1fr}.fab{display:flex}.brand img{width:120px}.brand i{display:none}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);gap:22px}.hdr{position:sticky;top:0}.hdr .wrap{min-height:60px;gap:10px}.hnav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.15);border-bottom:3px solid #ED1C24}.hdr.open .hnav{display:flex}.hnav a{padding:15px 20px;border-top:1px solid #eceeee;font-size:16px}.burger{display:flex}.hphone span{display:none}.hphone{width:40px;height:40px;border:2px solid #ED1C24;border-radius:50%;justify-content:center;margin-left:auto}.brand{gap:10px}.brand b{font-size:13px}h1{font-size:24px}.lead-form{grid-template-columns:1fr}.fab{display:flex}.brand img{width:110px}.brand i{display:none}}
 
 .adv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 0}
 .adv div{border:1px solid #e4e6e6;padding:16px 14px;display:flex;flex-direction:column;gap:6px;background:#fafbfa}
@@ -62,7 +64,8 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 <header class="hdr"><div class="wrap">
 <a class="brand" href="/"><img src="/agk-logo.png" alt="AG&amp;K" width="150" height="48"><span><b>ENERGY SOLUTIONS</b><i>Сонячна енергія · накопичення</i></span></a>
 <nav class="hnav"><a href="/">Головна</a><a href="/catalog">Каталог</a><a href="/#rishennia">Рішення</a><a href="/#partneram">Партнерам</a><a href="/#kontakt">Контакти</a></nav>
-<a class="hphone" href="tel:+48884884696">+48 884 884 696</a></div></header>
+<a class="hphone" href="tel:+48884884696" aria-label="Зателефонувати"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ED1C24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>+48 884 884 696</span></a>
+<button class="burger" type="button" aria-label="Меню" aria-expanded="false" onclick="var h=this.closest('.hdr');h.classList.toggle('open');this.setAttribute('aria-expanded',h.classList.contains('open'))"><span></span><span></span><span></span></button></div></header>
 <main class="wrap">
 <div class="crumbs"><a href="/">Головна</a> › <a href="/catalog?cat=balc">Для квартири і балкона</a> › Hoymiles HiBattery 1920 AC</div>
 <section class="hero">
