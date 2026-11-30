@@ -9,8 +9,22 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: his-3l-g3
+    name: "Hoymiles HIS-3L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: his-3-6l-g3s
     name: "Hoymiles HIS-3.6L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-3-6l-g3
+    name: "Hoymiles HIS-3.6L-G3"
     status: order
     qty: 0
     price:
@@ -23,6 +37,13 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: his-4-6l-g3
+    name: "Hoymiles HIS-4.6L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: his-5l-g3s
     name: "Hoymiles HIS-5L-G3S"
     status: order
@@ -30,8 +51,22 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: his-5l-g3
+    name: "Hoymiles HIS-5L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: his-6l-g3s
     name: "Hoymiles HIS-6L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: his-6l-g3
+    name: "Hoymiles HIS-6L-G3"
     status: ua
     qty: 10
     price:
@@ -44,8 +79,29 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: his-8l-g3
+    name: "Hoymiles HIS-8L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-5l-g3s
+    name: "Hoymiles HIT-5L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: hit-5l-g3
     name: "Hoymiles HIT-5L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-6l-g3s
+    name: "Hoymiles HIT-6L-G3S"
     status: order
     qty: 0
     price:
@@ -58,8 +114,22 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: hit-8l-g3s
+    name: "Hoymiles HIT-8L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: hit-8l-g3
     name: "Hoymiles HIT-8L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-10l-g3s
+    name: "Hoymiles HIT-10L-G3S"
     status: order
     qty: 0
     price:
@@ -72,8 +142,22 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: hit-12l-g3s
+    name: "Hoymiles HIT-12L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: hit-12l-g3
     name: "Hoymiles HIT-12L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-15l-g3s
+    name: "Hoymiles HIT-15L-G3S"
     status: order
     qty: 0
     price:
@@ -86,8 +170,22 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: hit-17l-g3s
+    name: "Hoymiles HIT-17L-G3S"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
   - slug: hit-17l-g3
     name: "Hoymiles HIT-17L-G3"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
+  - slug: hit-20l-g3s
+    name: "Hoymiles HIT-20L-G3S"
     status: order
     qty: 0
     price:
