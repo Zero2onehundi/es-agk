@@ -352,3 +352,10 @@ items:
     price:
     currency: UAH
     note: ""
+  - slug: hoyultra-128d
+    name: "Hoymiles HoyUltra 128D"
+    status: order
+    qty: 0
+    price:
+    currency: UAH
+    note: ""
