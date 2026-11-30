@@ -144,11 +144,13 @@ items:
   - name: FEB PowerX W5
     status: order
     qty: 0
+    price: 49000
     currency: UAH
     slug: feb-powerx-w5
   - name: FEB PowerX W16
     status: order
     qty: 0
+    price: 96000
     currency: UAH
     slug: feb-powerx-w16
   - name: FEB HV5120-S1 + HVBOX-S1
