@@ -1,0 +1,41 @@
+content:
+  - name: stock
+    label: Наявність і ціни
+    type: file
+    path: _data/stock.yml
+    fields:
+      - name: items
+        label: Товари
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Товар
+            type: string
+          - name: status
+            label: Статус
+            type: select
+            options:
+              values:
+                - { value: ua, label: "В наявності в Україні" }
+                - { value: fast, label: "В наявності — відправка до 3 днів" }
+                - { value: order, label: "Під замовлення — 14 днів" }
+          - name: qty
+            label: Кількість, шт.
+            type: number
+          - name: price
+            label: Ціна (порожньо = за запитом)
+            type: number
+          - name: currency
+            label: Валюта
+            type: select
+            options:
+              values:
+                - { value: UAH, label: "грн" }
+                - { value: EUR, label: "€" }
+          - name: note
+            label: Примітка на сторінці
+            type: string
+          - name: slug
+            label: Технічний код сторінки (не змінювати)
+            type: string
