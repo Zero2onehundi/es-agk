@@ -88,6 +88,8 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 if(_c==='granted')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
 gtag('js',new Date());gtag('config','G-VZ8GTBN5WB');</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VZ8GTBN5WB"></script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fbq('track','PageView');</script>
 <!-- /GA4 -->
 </head><body>
 <header class="hdr"><div class="wrap">
@@ -203,19 +205,22 @@ if(location.hash==='#buy')setTimeout(ordOpen,300);
 var b=document.getElementById('ckb');var c=null;try{c=localStorage.getItem('agk_consent')}catch(e){}
 if(!c)b.style.display='block';
 [].forEach.call(b.querySelectorAll('button'),function(x){x.onclick=function(){var v=x.dataset.ck;try{localStorage.setItem('agk_consent',v)}catch(e){}
- gtag('consent','update',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v});b.style.display='none'}});
+ gtag('consent','update',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v});try{fbq('consent',v==='granted'?'grant':'revoke');if(v==='granted')fbq('track','PageView')}catch(e){}b.style.display='none'}});
 function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+function fb(n,p){try{fbq('track',n,p||{})}catch(e){}}
 // contact clicks
 document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');var m=h.indexOf('tel:')===0?'phone':h.indexOf('viber:')===0?'viber':h.indexOf('t.me/')>-1?'telegram':(h.indexOf('wa.me/')>-1||h.indexOf('whatsapp')>-1)?'whatsapp':h.indexOf('mailto:')===0?'email':null;
- if(m)ev('contact_click',{method:m,link_url:h});
+ if(m){ev('contact_click',{method:m,link_url:h});fb('Contact',{content_name:m})}
  if(/\.pdf($|\?)/i.test(h))ev('doc_download',{file_name:h.split('/').pop()});},true);
+var om=document.getElementById('ordMain');if(om)fb('ViewContent',{content_name:om.dataset.name,content_type:'product',value:+om.dataset.price||0,currency:om.dataset.cur||'UAH'});
 // buy button opens order form
-var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.ordOpen;window.ordOpen=function(){var m=document.getElementById('ordMain');ev('begin_checkout',{currency:(m&&m.dataset.cur)||'UAH',value:+(m&&m.dataset.price)||0,items:[{item_name:m?m.dataset.name:document.title}]});return _o.apply(this,arguments)}}
+var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.ordOpen;window.ordOpen=function(){var m=document.getElementById('ordMain');ev('begin_checkout',{currency:(m&&m.dataset.cur)||'UAH',value:+(m&&m.dataset.price)||0,items:[{item_name:m?m.dataset.name:document.title}]});fb('InitiateCheckout',{currency:(m&&m.dataset.cur)||'UAH',value:+(m&&m.dataset.price)||0,content_name:m?m.dataset.name:document.title});return _o.apply(this,arguments)}}
 // form submits -> generate_lead
 [].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
  var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
  if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
  ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+ fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
 })});
 })();</script>
 <!-- /GA4-BODY -->
