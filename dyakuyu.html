@@ -55,7 +55,7 @@ fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fb
 <!-- /GA4 -->
 </head><body><header class="hdr"><div class="wrap">
 <a class="brand" href="/"><img src="/agk-logo.png" alt="AG&amp;K" width="150" height="48"><span><b>ENERGY SOLUTIONS</b><i>Сонячна енергія · накопичення</i></span></a>
-<nav class="hnav"><a href="/">Головна</a><a href="/catalog">Каталог</a><a href="/#rishennia">Рішення</a><a href="/#partneram">Партнерам</a><a href="/#kontakt">Контакти</a></nav>
+<nav class="hnav"><a href="/">Головна</a><a href="/catalog">Каталог</a><a href="/kalkulyator">Калькулятор</a><a href="/#rishennia">Рішення</a><a href="/#partneram">Партнерам</a><a href="/#kontakt">Контакти</a></nav>
 <a class="hphone" href="tel:+48884884696" aria-label="Зателефонувати"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ED1C24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>+48 884 884 696</span></a>
 <button class="burger" type="button" aria-label="Меню" aria-expanded="false" onclick="var h=this.closest('.hdr');h.classList.toggle('open');this.setAttribute('aria-expanded',h.classList.contains('open'))"><span></span><span></span><span></span></button></div></header>
 <main class="ty"><div class="ok"><svg width="36" height="36" viewBox="0 0 18 18" fill="none" stroke="#03953F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5l3.5 3.5 7.5-8"/></svg></div>
@@ -87,8 +87,8 @@ var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.o
 [].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
  var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
  if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
- ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
- fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
+ ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+ fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
 })});
 })();</script>
 <!-- /GA4-BODY -->
