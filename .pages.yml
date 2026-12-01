@@ -36,6 +36,40 @@ content:
           - name: note
             label: Примітка на сторінці
             type: string
+          - name: seller
+            label: Продавець
+            type: select
+            options:
+              values:
+                - { value: fop-bondarenko, label: "ФОП Бондаренко І.Л." }
           - name: slug
             label: Технічний код сторінки (не змінювати)
+            type: string
+  - name: sellers
+    label: Продавці (реквізити)
+    type: file
+    path: _data/sellers.yml
+    fields:
+      - name: items
+        label: Продавці
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Назва (як у реєстрі)
+            type: string
+          - name: code
+            label: РНОКПП / ЄДРПОУ
+            type: string
+          - name: address
+            label: Місцезнаходження
+            type: string
+          - name: phone
+            label: Телефон
+            type: string
+          - name: email
+            label: E-mail
+            type: string
+          - name: id
+            label: Технічний код (не змінювати)
             type: string
