@@ -1,0 +1,75 @@
+# AG&K Energy Solutions
+
+> Інтернет-магазин систем резервного живлення та сонячної енергетики для України: гібридні інвертори Hoymiles (HIS однофазні, HIT трифазні), батареї LiFePO4 FEB PowerX, системи «у розетку» Hoymiles HiBattery, мікроінвертори HMS, зарядні станції EV і комерційні системи HoyUltra. Продаж і доставка по Україні (Нова Пошта), монтаж, підбір обладнання для квартир, будинків, бізнесу та ОСББ (ліфти, насоси). Компанія AG&K LTD Sp. z o.o. (Варшава, з 2016 року).
+
+Контакти: +48 884 884 696, Telegram @Agk_energy, biuro@ag-k.eu
+
+## Головне
+- [Калькулятор резервного живлення](https://es.ag-k.eu/kalkulyator): підбір інвертора й батареї за списком приладів
+- [Резервне живлення ліфтів для ОСББ](https://es.ag-k.eu/rezervne-zhyvlennya-liftiv): інвертор і батареї для ліфтів, насосів, програма «СвітлоДім»
+- [Довідник](https://es.ag-k.eu/dovidnyk): короткі відповіді про інвертори, батареї, сонячні панелі
+- [Каталог](https://es.ag-k.eu/catalog)
+- [Доставка, оплата, повернення](https://es.ag-k.eu/umovy)
+
+## Гібридні інвертори
+- [Hoymiles HIS-3L-G3S](https://es.ag-k.eu/product/his-3l-g3s): 3 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-3L-G3](https://es.ag-k.eu/product/his-3l-g3): 3 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIS-3.6L-G3S](https://es.ag-k.eu/product/his-3-6l-g3s): 3,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-3.6L-G3](https://es.ag-k.eu/product/his-3-6l-g3): 3,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIS-4.6L-G3S](https://es.ag-k.eu/product/his-4-6l-g3s): 4,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-4.6L-G3](https://es.ag-k.eu/product/his-4-6l-g3): 4,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIS-5L-G3S](https://es.ag-k.eu/product/his-5l-g3s): 5 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-5L-G3](https://es.ag-k.eu/product/his-5l-g3): 5 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIS-6L-G3S](https://es.ag-k.eu/product/his-6l-g3s): 6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-6L-G3](https://es.ag-k.eu/product/his-6l-g3): 6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIS-8L-G3S](https://es.ag-k.eu/product/his-8l-g3s): 8 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
+- [Hoymiles HIS-8L-G3](https://es.ag-k.eu/product/his-8l-g3): 8 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
+- [Hoymiles HIT-5L-G3S](https://es.ag-k.eu/product/hit-5l-g3s): 5 кВт, 3 фази, 2 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-5L-G3](https://es.ag-k.eu/product/hit-5l-g3): 5 кВт, 3 фази, 2 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-6L-G3S](https://es.ag-k.eu/product/hit-6l-g3s): 6 кВт, 3 фази, 2 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-6L-G3](https://es.ag-k.eu/product/hit-6l-g3): 6 кВт, 3 фази, 2 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-8L-G3S](https://es.ag-k.eu/product/hit-8l-g3s): 8 кВт, 3 фази, 3 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-8L-G3](https://es.ag-k.eu/product/hit-8l-g3): 8 кВт, 3 фази, 3 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-10L-G3S](https://es.ag-k.eu/product/hit-10l-g3s): 10 кВт, 3 фази, 3 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-10L-G3](https://es.ag-k.eu/product/hit-10l-g3): 10 кВт, 3 фази, 3 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-12L-G3S](https://es.ag-k.eu/product/hit-12l-g3s): 12 кВт, 3 фази, 4 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-12L-G3](https://es.ag-k.eu/product/hit-12l-g3): 12 кВт, 3 фази, 4 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-15L-G3S](https://es.ag-k.eu/product/hit-15l-g3s): 15 кВт, 3 фази, 4 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-15L-G3](https://es.ag-k.eu/product/hit-15l-g3): 15 кВт, 3 фази, 4 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-17L-G3S](https://es.ag-k.eu/product/hit-17l-g3s): 17 кВт, 3 фази, 4 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-17L-G3](https://es.ag-k.eu/product/hit-17l-g3): 17 кВт, 3 фази, 4 MPPT, резерв < 10 мс, без дисплея
+- [Hoymiles HIT-20L-G3S](https://es.ag-k.eu/product/hit-20l-g3s): 20 кВт, 3 фази, 4 MPPT, резерв < 10 мс, з дисплеєм
+- [Hoymiles HIT-20L-G3](https://es.ag-k.eu/product/hit-20l-g3): 20 кВт, 3 фази, 4 MPPT, резерв < 10 мс, без дисплея
+
+## Акумулятори (низьковольтні)
+- [FEB PowerX W5](https://es.ag-k.eu/product/feb-powerx-w5): 5,12 кВт·год, 51,2 В, настінний, IP65
+- [FEB PowerX W16](https://es.ag-k.eu/product/feb-powerx-w16): 16,07 кВт·год, 51,2 В, підлогова, IP65
+
+## Акумулятори (високовольтні)
+- [FEB HV5120-S1 + HVBOX-S1](https://es.ag-k.eu/product/feb-hv5120-s1): модулі по 5,12 кВт·год, до 8 у стеку
+
+## Для квартири і балкона
+- [Hoymiles HMS-600W-2T](https://es.ag-k.eu/product/hms-600w-2t): 600 ВА, 2 панелі, Wi-Fi, IP67
+- [Hoymiles HMS-700W-2T](https://es.ag-k.eu/product/hms-700w-2t): 700 ВА, 2 панелі, Wi-Fi, IP67
+- [Hoymiles HMS-800W-2T](https://es.ag-k.eu/product/hms-800w-2t): 800 ВА, 2 панелі, Wi-Fi, IP67
+- [Hoymiles HMS-900W-2T](https://es.ag-k.eu/product/hms-900w-2t): 900 ВА, 2 панелі, Wi-Fi, IP67
+- [Hoymiles HMS-1000W-2T](https://es.ag-k.eu/product/hms-1000w-2t): 1000 ВА, 2 панелі, Wi-Fi, IP67
+- [Hoymiles HiBattery 1920 AC](https://es.ag-k.eu/product/hibattery-1920-ac): 1,92 кВт·год, вихід 800 ВА, розетка Schuko
+- [Hoymiles HiBattery HB-4020-AC](https://es.ag-k.eu/product/hibattery-4020-ac): 4,02 кВт·год, вихід у мережу 800 Вт
+- [Hoymiles HiBattery HB-4020-ACM](https://es.ag-k.eu/product/hibattery-4020-acm): 4,02 кВт·год, вихід у мережу 2500 Вт
+- [Hoymiles HiBattery HB-4020-X](https://es.ag-k.eu/product/hibattery-4020-x): 4,02 кВт·год, 4 MPPT, до 8 панелей, 800 Вт у мережу
+- [Hoymiles HiBattery HB-4020-XM](https://es.ag-k.eu/product/hibattery-4020-xm): 4,02 кВт·год, 4 MPPT, до 8 панелей, 2500 Вт у мережу
+- [Hoymiles HiBattery HB-4020-S](https://es.ag-k.eu/product/hibattery-4020-s): 4,02 кВт·год, розширення HiBattery 4020 AC / X
+
+## Зарядні станції EV
+- [Hoymiles VAS-7-G2](https://es.ag-k.eu/product/hoymiles-vas-7-g2): 7 кВт, 1 фаза, кабель Type 2 5 м
+- [Hoymiles VAT-11-G2](https://es.ag-k.eu/product/hoymiles-vat-11-g2): 11 кВт, 3 фази, кабель Type 2 5 м
+- [Hoymiles VAT-22-G2](https://es.ag-k.eu/product/hoymiles-vat-22-g2): 22 кВт, 3 фази, кабель Type 2 5 м
+
+## Для бізнесу
+- [Hoymiles HoyUltra 261A HESS-261-2h(99)](https://es.ag-k.eu/product/hoyultra-261a-100kw): 261 кВт·год, 99,9 кВт, рідинне охолодження
+- [Hoymiles HoyUltra 261A HESS-261-2h(124)](https://es.ag-k.eu/product/hoyultra-261a-125kw-124): 261 кВт·год, 124,9 кВт, рідинне охолодження
+- [Hoymiles HoyUltra 261A HESS-261-2h](https://es.ag-k.eu/product/hoyultra-261a-125kw): 261 кВт·год, 125 кВт, рідинне охолодження
+- [Шафа комутації Hoymiles HU-02-STS-436-02B](https://es.ag-k.eu/product/hoymiles-sts-436): 630 А, 436,5 кВА, перемикання ≤ 20 мс
+- [Шафа комутації Hoymiles HU-02-STS-692-04B](https://es.ag-k.eu/product/hoymiles-sts-692): 1000 А, 692,8 кВА, перемикання ≤ 20 мс
+- [Hoymiles HoyUltra 128D](https://es.ag-k.eu/product/hoyultra-128d): 128 кВт·год, 50 кВт, вхід PV 100 кВт, рідинне охолодження

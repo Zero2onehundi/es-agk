@@ -116,6 +116,7 @@ fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fb
         </div>
         <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="catalog" style="color: inherit;">Каталог</a></div>
         <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="kalkulyator" style="color: inherit;">Калькулятор</a></div>
+        <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="rezervne-zhyvlennya-liftiv" style="color: inherit;">Для ОСББ</a></div>
         <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="#rishennia" style="color: inherit;">Рішення</a></div>
         <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="#brendy" style="color: inherit;">Бренди</a></div>
         <div style="display: flex; align-items: center; padding: 15px 16px 0; font-size: 14px; color: #0f0f0f;"><a href="#partneram" style="color: inherit;">Партнерам</a></div>
@@ -278,7 +279,7 @@ fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fb
     <div class="wrap" style="width: 1170px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px;">
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <h2 style="font-size: 24px; font-weight: 500; color: #ED1C24; letter-spacing: 0.02em;" id="rishennia">ОБЕРІТЬ, ЩО ВАМ ПОТРІБНО</h2>
-        <p style="font-size: 16px; line-height: 1.55; color: #45454d;">Почніть із задачі — ми підберемо обладнання під неї. <a class="calc-lead" href="/kalkulyator" style="color: #ED1C24; font-weight: 700;">Або порахуйте самі в калькуляторі →</a></p>
+        <p style="font-size: 16px; line-height: 1.55; color: #45454d;">Почніть із задачі — ми підберемо обладнання під неї. <a class="calc-lead" href="/kalkulyator" style="color: #ED1C24; font-weight: 700;">Або порахуйте самі в калькуляторі →</a> · <a class="calc-osbb" href="/rezervne-zhyvlennya-liftiv" style="color: #03953F; font-weight: 700;">Ліфти й насоси для ОСББ →</a></p>
       </div>
       <div class="grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;">
         <div style="background: #ffffff; border-top: 3px solid #ED1C24; box-shadow: 0 0 30px rgba(0,0,0,0.08); padding: 28px 24px; display: flex; flex-direction: column; gap: 14px;">
@@ -857,8 +858,8 @@ var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.o
 [].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
  var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
  if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
- ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
- fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
+ ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.classList.contains('osbb-form')?'osbb':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+ fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.classList.contains('osbb-form')?'osbb':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
 })});
 })();</script>
 <!-- /GA4-BODY -->
