@@ -62,7 +62,15 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .bd b{font-size:15px}.bd .sub{font-size:13px;color:#5b5b63}.bd .badge{align-self:flex-start;margin:4px 0 0}.pr{margin-top:auto;font-weight:700;font-size:16px;padding-top:6px}
 .empty{display:none;padding:40px 0;color:#5b5b63}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.filters{position:static;padding:10px 0;gap:8px}.frow{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px}.frow::-webkit-scrollbar{display:none}.frow>span{width:auto;flex:none;font-size:11px}.filters button{flex:none;white-space:nowrap;padding:7px 11px;font-size:13px}}
-</style></head><body>
+</style><!-- GA4 -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+var _c=null;try{_c=localStorage.getItem('agk_consent')}catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+if(_c==='granted')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+gtag('js',new Date());gtag('config','G-VZ8GTBN5WB');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VZ8GTBN5WB"></script>
+<!-- /GA4 -->
+</head><body>
 <header class="hdr"><div class="wrap">
 <a class="brand" href="/"><img src="/agk-logo.png" alt="AG&amp;K" width="150" height="48"><span><b>ENERGY SOLUTIONS</b><i>Сонячна енергія · накопичення</i></span></a>
 <nav class="hnav"><a href="/">Головна</a><a href="/catalog">Каталог</a><a href="/#rishennia">Рішення</a><a href="/#partneram">Партнерам</a><a href="/#kontakt">Контакти</a></nav>
@@ -363,4 +371,28 @@ document.querySelectorAll('.filters button').forEach(function(b){b.onclick=funct
 sel.onchange=function(){sort=sel.value;apply()};apply();
 })();
 </script>
+<!-- GA4-BODY -->
+<div id="ckb" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:1000;max-width:560px;margin:0 auto;background:#fff;box-shadow:0 10px 40px rgba(0,0,0,.25);border-top:3px solid #ED1C24;padding:16px 18px;font:14px/1.5 Arial,sans-serif;color:#191921">
+<div style="margin-bottom:12px">Ми використовуємо cookies для аналітики, щоб покращувати сайт і рекламу. Ви можете погодитись або відмовитись — сайт працюватиме в обох випадках.</div>
+<div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap"><button type="button" data-ck="denied" style="border:1px solid #d3d5d5;background:#fff;padding:10px 16px;font:14px Arial;cursor:pointer;color:#191921">Відхилити</button><button type="button" data-ck="granted" style="border:0;background:#ED1C24;color:#fff;padding:10px 18px;font:700 14px Arial;cursor:pointer">Прийняти</button></div></div>
+<script>(function(){
+var b=document.getElementById('ckb');var c=null;try{c=localStorage.getItem('agk_consent')}catch(e){}
+if(!c)b.style.display='block';
+[].forEach.call(b.querySelectorAll('button'),function(x){x.onclick=function(){var v=x.dataset.ck;try{localStorage.setItem('agk_consent',v)}catch(e){}
+ gtag('consent','update',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v});b.style.display='none'}});
+function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+// contact clicks
+document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');var m=h.indexOf('tel:')===0?'phone':h.indexOf('viber:')===0?'viber':h.indexOf('t.me/')>-1?'telegram':(h.indexOf('wa.me/')>-1||h.indexOf('whatsapp')>-1)?'whatsapp':h.indexOf('mailto:')===0?'email':null;
+ if(m)ev('contact_click',{method:m,link_url:h});
+ if(/\.pdf($|\?)/i.test(h))ev('doc_download',{file_name:h.split('/').pop()});},true);
+// buy button opens order form
+var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.ordOpen;window.ordOpen=function(){var m=document.getElementById('ordMain');ev('begin_checkout',{currency:(m&&m.dataset.cur)||'UAH',value:+(m&&m.dataset.price)||0,items:[{item_name:m?m.dataset.name:document.title}]});return _o.apply(this,arguments)}}
+// form submits -> generate_lead
+[].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
+ var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
+ if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
+ ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+})});
+})();</script>
+<!-- /GA4-BODY -->
 </body></html>
