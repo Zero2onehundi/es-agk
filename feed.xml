@@ -4,7 +4,7 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
-<title>AG&amp;K Energy Solutions</title><link>https://es.ag-k.eu/</link><description>Інвертори, акумулятори та накопичувачі енергії</description>{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3s' | first %}{% if s.price %}
+<title>AG&amp;K Energy Solutions</title><link>https://es.ag-k.eu/</link><description>Інвертори, акумулятори та накопичувачі енергії</description>{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-3l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-3L-G3S — 3 кВт, однофазний, з дисплеєм</g:title>
@@ -17,7 +17,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-3l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-3L-G3 — 3 кВт, однофазний, без дисплея</g:title>
@@ -30,7 +30,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-3-6l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-3.6L-G3S — 3,6 кВт, однофазний, з дисплеєм</g:title>
@@ -43,7 +43,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-3-6l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-3.6L-G3 — 3,6 кВт, однофазний, без дисплея</g:title>
@@ -56,7 +56,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-4-6l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-4.6L-G3S — 4,6 кВт, однофазний, з дисплеєм</g:title>
@@ -69,7 +69,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-4-6l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-4.6L-G3 — 4,6 кВт, однофазний, без дисплея</g:title>
@@ -82,7 +82,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-5l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-5L-G3S — 5 кВт, однофазний, з дисплеєм</g:title>
@@ -95,7 +95,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-5l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-5L-G3 — 5 кВт, однофазний, без дисплея</g:title>
@@ -108,7 +108,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-6l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-6l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-6L-G3S — 6 кВт, однофазний, з дисплеєм</g:title>
@@ -121,7 +121,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-6l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-6l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-6L-G3 — 6 кВт, однофазний, без дисплея</g:title>
@@ -134,7 +134,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-8l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-8L-G3S — 8 кВт, однофазний, з дисплеєм</g:title>
@@ -147,7 +147,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-8l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-8L-G3 — 8 кВт, однофазний, без дисплея</g:title>
@@ -160,7 +160,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-5l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-5l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-5l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-5L-G3S — 5 кВт, трифазний, з дисплеєм</g:title>
@@ -173,7 +173,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-5l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-5l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-5l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-5L-G3 — 5 кВт, трифазний, без дисплея</g:title>
@@ -186,7 +186,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-6l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-6l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-6L-G3S — 6 кВт, трифазний, з дисплеєм</g:title>
@@ -199,7 +199,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-6l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-6l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-6L-G3 — 6 кВт, трифазний, без дисплея</g:title>
@@ -212,7 +212,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-8l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-8l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-8l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-8L-G3S — 8 кВт, трифазний, з дисплеєм</g:title>
@@ -225,7 +225,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-8l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-8l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-8l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-8L-G3 — 8 кВт, трифазний, без дисплея</g:title>
@@ -238,7 +238,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-10l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-10l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-10l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-10L-G3S — 10 кВт, трифазний, з дисплеєм</g:title>
@@ -251,7 +251,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-10l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-10l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-10l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-10L-G3 — 10 кВт, трифазний, без дисплея</g:title>
@@ -264,7 +264,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-12l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-12l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-12l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-12L-G3S — 12 кВт, трифазний, з дисплеєм</g:title>
@@ -277,7 +277,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-12l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-12l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-12l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-12L-G3 — 12 кВт, трифазний, без дисплея</g:title>
@@ -290,7 +290,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-15l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-15l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-15l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-15L-G3S — 15 кВт, трифазний, з дисплеєм</g:title>
@@ -303,7 +303,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-15l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-15l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-15l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-15L-G3 — 15 кВт, трифазний, без дисплея</g:title>
@@ -316,7 +316,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-17l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-17l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-17l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-17L-G3S — 17 кВт, трифазний, з дисплеєм</g:title>
@@ -329,7 +329,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-17l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-17l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-17l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-17L-G3 — 17 кВт, трифазний, без дисплея</g:title>
@@ -342,7 +342,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-20l-g3s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-20l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-20l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-20L-G3S — 20 кВт, трифазний, з дисплеєм</g:title>
@@ -355,7 +355,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-20l-g3' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hit-20l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hit-20l-g3</g:id>
 <g:title>Гібридний інвертор Hoymiles HIT-20L-G3 — 20 кВт, трифазний, без дисплея</g:title>
@@ -368,7 +368,7 @@ sitemap: false
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-powerx-w5' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-powerx-w5' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>feb-powerx-w5</g:id>
 <g:title>Акумулятор FEB PowerX W5 — 5,12 кВт·год, LiFePO4, 51,2 В</g:title>
@@ -381,7 +381,7 @@ sitemap: false
 <g:product_type>Акумулятори (низьковольтні)</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-powerx-w16' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-powerx-w16' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>feb-powerx-w16</g:id>
 <g:title>Акумулятор FEB PowerX W16 — 16,07 кВт·год, LiFePO4, 51,2 В</g:title>
@@ -394,7 +394,7 @@ sitemap: false
 <g:product_type>Акумулятори (низьковольтні)</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-hv5120-s1' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'feb-hv5120-s1' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>feb-hv5120-s1</g:id>
 <g:title>Високовольтна модульна батарея FEB HV5120-S1 + HVBOX-S1</g:title>
@@ -407,7 +407,7 @@ sitemap: false
 <g:product_type>Акумулятори (високовольтні)</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-600w-2t' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-600w-2t' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hms-600w-2t</g:id>
 <g:title>Мікроінвертор Hoymiles HMS-600W-2T — 600 ВА, на 2 панелі</g:title>
@@ -420,7 +420,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-700w-2t' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-700w-2t' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hms-700w-2t</g:id>
 <g:title>Мікроінвертор Hoymiles HMS-700W-2T — 700 ВА, на 2 панелі</g:title>
@@ -433,7 +433,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-800w-2t' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-800w-2t' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hms-800w-2t</g:id>
 <g:title>Мікроінвертор Hoymiles HMS-800W-2T — 800 ВА, на 2 панелі</g:title>
@@ -446,7 +446,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-900w-2t' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-900w-2t' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hms-900w-2t</g:id>
 <g:title>Мікроінвертор Hoymiles HMS-900W-2T — 900 ВА, на 2 панелі</g:title>
@@ -459,7 +459,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-1000w-2t' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hms-1000w-2t' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hms-1000w-2t</g:id>
 <g:title>Мікроінвертор Hoymiles HMS-1000W-2T — 1000 ВА, на 2 панелі</g:title>
@@ -472,7 +472,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-1920-ac' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-1920-ac' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-1920-ac</g:id>
 <g:title>Hoymiles HiBattery 1920 AC — накопичувач 1,92 кВт·год у розетку</g:title>
@@ -485,7 +485,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-ac' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-ac' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-4020-ac</g:id>
 <g:title>Hoymiles HiBattery HB-4020-AC — накопичувач 4,02 кВт·год, 800 Вт</g:title>
@@ -498,7 +498,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-acm' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-acm' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-4020-acm</g:id>
 <g:title>Hoymiles HiBattery HB-4020-ACM — накопичувач 4,02 кВт·год, 2500 Вт</g:title>
@@ -511,7 +511,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-x' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-x' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-4020-x</g:id>
 <g:title>Hoymiles HiBattery HB-4020-X — 4,02 кВт·год з інвертором для панелей</g:title>
@@ -524,7 +524,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-xm' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-xm' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-4020-xm</g:id>
 <g:title>Hoymiles HiBattery HB-4020-XM — 4,02 кВт·год з інвертором для панелей</g:title>
@@ -537,7 +537,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-s' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hibattery-4020-s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hibattery-4020-s</g:id>
 <g:title>Hoymiles HB-4020-S — додаткова батарея 4,02 кВт·год для HiBattery 4020</g:title>
@@ -550,7 +550,7 @@ sitemap: false
 <g:product_type>Для квартири і балкона</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vas-7-g2' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vas-7-g2' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoymiles-vas-7-g2</g:id>
 <g:title>Зарядна станція Hoymiles VAS-7-G2 — 7 кВт, Type 2</g:title>
@@ -563,7 +563,7 @@ sitemap: false
 <g:product_type>Зарядні станції EV</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vat-11-g2' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vat-11-g2' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoymiles-vat-11-g2</g:id>
 <g:title>Зарядна станція Hoymiles VAT-11-G2 — 11 кВт, Type 2</g:title>
@@ -576,7 +576,7 @@ sitemap: false
 <g:product_type>Зарядні станції EV</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vat-22-g2' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-vat-22-g2' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoymiles-vat-22-g2</g:id>
 <g:title>Зарядна станція Hoymiles VAT-22-G2 — 22 кВт, Type 2</g:title>
@@ -589,7 +589,7 @@ sitemap: false
 <g:product_type>Зарядні станції EV</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-100kw' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-100kw' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoyultra-261a-100kw</g:id>
 <g:title>Hoymiles HoyUltra 261A (HESS-261-2h(99)) — 261 кВт·год / 99,9 кВт</g:title>
@@ -602,7 +602,7 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw-124' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw-124' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoyultra-261a-125kw-124</g:id>
 <g:title>Hoymiles HoyUltra 261A (HESS-261-2h(124)) — 261 кВт·год / 124,9 кВт</g:title>
@@ -615,7 +615,7 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoyultra-261a-125kw</g:id>
 <g:title>Hoymiles HoyUltra 261A (HESS-261-2h) — 261 кВт·год / 125 кВт</g:title>
@@ -628,7 +628,7 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-sts-436' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-sts-436' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoymiles-sts-436</g:id>
 <g:title>Шафа комутації Hoymiles STS HU-02-STS-436-02B — 630 А, 436,5 кВА</g:title>
@@ -641,7 +641,7 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-sts-692' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-sts-692' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoymiles-sts-692</g:id>
 <g:title>Шафа комутації Hoymiles STS HU-02-STS-692-04B — 1000 А, 692,8 кВА</g:title>
@@ -654,7 +654,7 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-128d' | first %}{% if s.price %}
+</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-128d' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoyultra-128d</g:id>
 <g:title>Hoymiles HoyUltra 128D — гібридна система 128 кВт·год / 50 кВт</g:title>
