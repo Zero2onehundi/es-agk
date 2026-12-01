@@ -44,13 +44,13 @@ table.spec th{background:#f3f5f2;font-size:13px}
 .lead-form{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:10px;max-width:1000px}
 .inp{height:48px;border:1px solid #d3d5d5;padding:0 14px;font-size:14px;font-family:inherit;width:100%}.inp:focus{outline:none;border-color:#ED1C24}
 button.btn{border:0;cursor:pointer;font-family:inherit}
-.ftr{background:linear-gradient(#fcfcfc,#edeeee);border-top:3px solid #ED1C24;margin-top:30px}.ftr .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:90px;font-size:13px;color:#5b5b63;flex-wrap:wrap}
+.ftr{background:linear-gradient(#fcfcfc,#edeeee);border-top:3px solid #ED1C24;margin-top:30px}.ftr .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:90px;padding-top:20px;padding-bottom:20px;font-size:13px;color:#5b5b63;flex-wrap:wrap}
 .fab{position:fixed;right:14px;bottom:14px;display:none;flex-direction:column;gap:10px;z-index:9}.fab a{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 12px/1 Arial;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);gap:22px}.hdr{position:sticky;top:0}.hdr .wrap{min-height:60px;gap:10px}.hnav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.15);border-bottom:3px solid #ED1C24}.hdr.open .hnav{display:flex}.hnav a{padding:15px 20px;border-top:1px solid #eceeee;font-size:16px}.burger{display:flex}.hphone span{display:none}.hphone{width:40px;height:40px;border:2px solid #ED1C24;border-radius:50%;justify-content:center;margin-left:auto}.brand{gap:10px}.brand b{font-size:13px}h1{font-size:24px}.lead-form{grid-template-columns:1fr}.fab{display:flex}.brand img{width:110px}.brand i{display:none}}
 
 .cat-top{padding:26px 0 6px}.cat-top h1{margin:0 0 6px}.cat-top p{color:#45454d;margin:0}
 .filters{position:sticky;top:0;background:#fff;z-index:5;padding:14px 0;border-bottom:1px solid #eceeee;display:flex;flex-direction:column;gap:10px}
-.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.frow>span{font-size:12px;color:#5b5b63;width:92px}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:relative;padding-left:108px;min-height:38px}.frow>span{font-size:12px;color:#5b5b63;width:100px;position:absolute;left:0;top:11px}
 .filters button{border:1px solid #d3d5d5;background:#fff;padding:8px 12px;font:14px Arial;cursor:pointer;color:#191921}
 .filters button.on{border-color:#ED1C24;color:#ED1C24;font-weight:700;background:#fff5f5}
 .filters select{border:1px solid #d3d5d5;padding:8px 10px;font:14px Arial;background:#fff}
@@ -61,7 +61,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .bd{padding:14px;display:flex;flex-direction:column;gap:6px;flex-grow:1}.bd .cat{font-size:11px;color:#03953F;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .bd b{font-size:15px}.bd .sub{font-size:13px;color:#5b5b63}.bd .badge{align-self:flex-start;margin:4px 0 0}.pr{margin-top:auto;font-weight:700;font-size:16px;padding-top:6px}
 .empty{display:none;padding:40px 0;color:#5b5b63}
-@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.filters{position:static;padding:10px 0;gap:8px}.frow{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px}.frow::-webkit-scrollbar{display:none}.frow>span{width:auto;flex:none;font-size:11px}.filters button{flex:none;white-space:nowrap;padding:7px 11px;font-size:13px}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.filters{position:static;padding:10px 0;gap:8px}.frow{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px}.frow>span{position:static;flex:none;width:auto;padding-right:4px}.frow::-webkit-scrollbar{display:none}.frow>span{width:auto;flex:none;font-size:11px}.filters button{flex:none;white-space:nowrap;padding:7px 11px;font-size:13px}}
 </style><!-- GA4 -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 var _c=null;try{_c=localStorage.getItem('agk_consent')}catch(e){}
