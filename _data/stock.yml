@@ -37,6 +37,7 @@ items:
   - name: Hoymiles HIS-5L-G3
     status: order
     qty: 0
+    price: 32110
     currency: UAH
     slug: his-5l-g3
   - name: Hoymiles HIS-6L-G3S
@@ -68,6 +69,7 @@ items:
   - name: Hoymiles HIT-5L-G3
     status: order
     qty: 0
+    price: 63360
     currency: UAH
     slug: hit-5l-g3
   - name: Hoymiles HIT-6L-G3S
@@ -78,6 +80,7 @@ items:
   - name: Hoymiles HIT-6L-G3
     status: order
     qty: 0
+    price: 65340
     currency: UAH
     slug: hit-6l-g3
   - name: Hoymiles HIT-8L-G3S
@@ -88,6 +91,7 @@ items:
   - name: Hoymiles HIT-8L-G3
     status: order
     qty: 0
+    price: 66780
     currency: UAH
     slug: hit-8l-g3
   - name: Hoymiles HIT-10L-G3S
@@ -98,6 +102,7 @@ items:
   - name: Hoymiles HIT-10L-G3
     status: order
     qty: 0
+    price: 73770
     currency: UAH
     slug: hit-10l-g3
   - name: Hoymiles HIT-12L-G3S
@@ -108,6 +113,7 @@ items:
   - name: Hoymiles HIT-12L-G3
     status: order
     qty: 0
+    price: 76440
     currency: UAH
     slug: hit-12l-g3
   - name: Hoymiles HIT-15L-G3S
@@ -118,6 +124,7 @@ items:
   - name: Hoymiles HIT-15L-G3
     status: order
     qty: 0
+    price: 93020
     currency: UAH
     slug: hit-15l-g3
   - name: Hoymiles HIT-17L-G3S
@@ -128,6 +135,7 @@ items:
   - name: Hoymiles HIT-17L-G3
     status: order
     qty: 0
+    price: 88990
     currency: UAH
     slug: hit-17l-g3
   - name: Hoymiles HIT-20L-G3S
@@ -171,6 +179,7 @@ items:
   - name: Hoymiles HMS-800W-2T
     status: order
     qty: 0
+    price: 5600
     currency: UAH
     slug: hms-800w-2t
   - name: Hoymiles HMS-900W-2T
@@ -181,6 +190,7 @@ items:
   - name: Hoymiles HMS-1000W-2T
     status: order
     qty: 0
+    price: 7600
     currency: UAH
     slug: hms-1000w-2t
   - name: Hoymiles HiBattery 1920 AC
