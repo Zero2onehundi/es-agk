@@ -26,6 +26,7 @@ h1{font-size:30px;line-height:1.2;margin:0 0 10px}.lead{font-size:16px;color:#45
 .price{background:#f6f7f7;border-left:4px solid #03953F;padding:14px 16px;margin:0 0 18px;font-size:14px;color:#45454d;line-height:1.5}
 .badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 8px;margin-bottom:8px;letter-spacing:.02em}.b-ua{background:#e3f4e9;color:#03953F}.b-fast{background:#e6f0fb;color:#1d6fc4}.b-order{background:#eceeee;color:#5b5b63}.price em{font-style:normal;font-size:12px;color:#5b5b63;margin-left:8px}.st-fast{border-left-color:#1d6fc4}
 .price b{display:block;font-size:18px;color:#191921;margin-bottom:2px}
+.optbtn{display:inline-block;margin:-8px 0 18px;font-size:14px;font-weight:700;color:#03953F;border-bottom:1px dashed #03953F;text-decoration:none}.optbtn:hover{color:#ED1C24;border-color:#ED1C24}.opt{background:#f2f8f4;padding:24px}.opt select.inp{background:#fff}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 18px;font-weight:700;font-size:14px;color:#fff;border-radius:2px}
 .btn:hover{color:#fff;filter:brightness(.92)}.b-red{background:#ED1C24;box-shadow:0 8px 22px rgba(237,28,36,.25)}.b-tg{background:#2AABEE}.b-vb{background:#7360F2}.b-wa{background:#25D366}
@@ -131,8 +132,8 @@ var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.o
 [].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
  var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
  if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
- ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.classList.contains('osbb-form')?'osbb':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
- fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.classList.contains('osbb-form')?'osbb':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
+ ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.id==='optForm'?'wholesale':f.classList.contains('osbb-form')?'osbb':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+ fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.id==='optForm'?'wholesale':f.classList.contains('osbb-form')?'osbb':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
 })});
 })();</script>
 <!-- /GA4-BODY -->
