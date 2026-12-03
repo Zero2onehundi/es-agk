@@ -32,6 +32,7 @@ h1{font-size:30px;line-height:1.2;margin:0 0 10px}.lead{font-size:16px;color:#45
 .price{background:#f6f7f7;border-left:4px solid #03953F;padding:14px 16px;margin:0 0 18px;font-size:14px;color:#45454d;line-height:1.5}
 .badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 8px;margin-bottom:8px;letter-spacing:.02em}.b-ua{background:#e3f4e9;color:#03953F}.b-fast{background:#e6f0fb;color:#1d6fc4}.b-order{background:#eceeee;color:#5b5b63}.price em{font-style:normal;font-size:12px;color:#5b5b63;margin-left:8px}.st-fast{border-left-color:#1d6fc4}
 .price b{display:block;font-size:18px;color:#191921;margin-bottom:2px}
+.optbtn{display:inline-block;margin:-8px 0 18px;font-size:14px;font-weight:700;color:#03953F;border-bottom:1px dashed #03953F;text-decoration:none}.optbtn:hover{color:#ED1C24;border-color:#ED1C24}.opt{background:#f2f8f4;padding:24px}.opt select.inp{background:#fff}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 18px;font-weight:700;font-size:14px;color:#fff;border-radius:2px}
 .btn:hover{color:#fff;filter:brightness(.92)}.b-red{background:#ED1C24;box-shadow:0 8px 22px rgba(237,28,36,.25)}.b-tg{background:#2AABEE}.b-vb{background:#7360F2}.b-wa{background:#25D366}
@@ -115,7 +116,6 @@ fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fb
 <input type="tel" name="Телефон" placeholder="+380 __ ___ __ __" required autocomplete="tel"><button type="submit">Передзвоніть мені</button></form></div>
 <button class="qf-b" type="button" aria-expanded="false" onclick="var q=document.getElementById('qf');q.classList.toggle('open');this.setAttribute('aria-expanded',q.classList.contains('open'));document.getElementById('cbPage').value=location.href"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1-5A8 8 0 1 1 21 12Z"/></svg><span>Зв'язатися</span></button></div>
 <!-- /QFAB -->
-
 <header class="hdr"><div class="wrap">
 <a class="brand" href="/"><img src="/agk-logo.png" alt="AG&amp;K" width="150" height="48"><span><b>ENERGY SOLUTIONS</b><i>Сонячна енергія · накопичення</i></span></a>
 <nav class="hnav"><a href="/catalog">Каталог</a><a href="/kalkulyator">Калькулятор</a><a href="/rezervne-zhyvlennya-liftiv">Для ОСББ</a><a href="/#rishennia">Рішення</a><a href="/#partneram">Партнерам</a><a href="/#kontakt">Контакти</a></nav>
@@ -136,6 +136,7 @@ t.addEventListener('scroll',function(){var c=cur();b.forEach(function(x,i){x.cla
 <p class="lead">Hoymiles HIT-12L-G3S — трифазний гібридний інвертор потужністю 12 кВт для систем резервного живлення та сонячних станцій. Він керує мережею, сонячними панелями й акумулятором 48 В і за відключення світла переводить будинок чи бізнес на батарею менш ніж за 10 мс.</p>
 <div class="facts"><div><span>Номінальна потужність</span><strong>12 кВт</strong></div><div><span>Фазність</span><strong>3 фази (3L/N/PE)</strong></div><div><span>Сонячні панелі</span><strong>до 24000 Вт</strong></div><div><span>Батарея</span><strong>48 В (40–60 В), LiFePO4 / AGM</strong></div><div><span>Перемикання на резерв</span><strong>&lt; 10 мс</strong></div><div><span>Інтерфейс</span><strong>РК-дисплей + застосунок</strong></div></div>
 {% if s.status == 'ua' %}<div class='price st-ua'><span class='badge b-ua'>● В наявності в Україні</span>{% if s.qty and s.qty > 0 %}<em>{{ s.qty }} шт.</em>{% endif %}<b>{% if s.price %}{% assign p_ = s.price | round %}{% if p_ >= 1000000 %}{{ p_ | divided_by: 1000000 }} {{ p_ | divided_by: 1000 | modulo: 1000 | prepend: '00' | slice: -3, 3 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% elsif p_ >= 1000 %}{{ p_ | divided_by: 1000 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% else %}{{ p_ }}{% endif %}{% if s.currency == 'EUR' %} €{% else %} грн{% endif %}{% else %}Ціна — уточнюйте в менеджера{% endif %}</b>Швидка відправка зі складу в Україні. Гарантія, сервіс в Україні.{% if s.note %} {{ s.note }}{% endif %}</div>{% elsif s.status == 'fast' %}<div class='price st-fast'><span class='badge b-fast'>● В наявності — відправка до 3 днів</span>{% if s.qty and s.qty > 0 %}<em>{{ s.qty }} шт.</em>{% endif %}<b>{% if s.price %}{% assign p_ = s.price | round %}{% if p_ >= 1000000 %}{{ p_ | divided_by: 1000000 }} {{ p_ | divided_by: 1000 | modulo: 1000 | prepend: '00' | slice: -3, 3 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% elsif p_ >= 1000 %}{{ p_ | divided_by: 1000 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% else %}{{ p_ }}{% endif %}{% if s.currency == 'EUR' %} €{% else %} грн{% endif %}{% else %}Ціна — уточнюйте в менеджера{% endif %}</b>Відправка протягом 3 днів після оплати. Гарантія, сервіс в Україні.{% if s.note %} {{ s.note }}{% endif %}</div>{% else %}<div class='price'><span class='badge b-order'>Під замовлення</span><b>{% if s.price %}{% assign p_ = s.price | round %}{% if p_ >= 1000000 %}{{ p_ | divided_by: 1000000 }} {{ p_ | divided_by: 1000 | modulo: 1000 | prepend: '00' | slice: -3, 3 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% elsif p_ >= 1000 %}{{ p_ | divided_by: 1000 }} {{ p_ | modulo: 1000 | prepend: '00' | slice: -3, 3 }}{% else %}{{ p_ }}{% endif %}{% if s.currency == 'EUR' %} €{% else %} грн{% endif %}{% else %}Ціна — за запитом{% endif %}</b>Доставка 14 днів, наявність уточнюйте в менеджера. Гарантія, сервіс в Україні. Оптові ціни для інсталяторів.{% if s.note %} {{ s.note }}{% endif %}</div>{% endif %}
+<a class="optbtn" href="#opt">Спеціальна ціна для інсталяторів і оптовиків →</a>
 <div class="buybar"><button type="button" class="btn-buy" onclick="ordOpen()">{% if s.status == 'ua' or s.status == 'fast' %}КУПИТИ{% else %}ОФОРМИТИ ЗАМОВЛЕННЯ{% endif %} <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
 <small>Оформлення за 1 хвилину. Менеджер зателефонує, підтвердить наявність і надішле рахунок.</small></div>
 <dialog class="ord" id="ord"><div class="ord-h"><b>Оформлення замовлення</b><button type="button" class="ord-x" aria-label="Закрити" onclick="document.getElementById('ord').close()">×</button></div>
@@ -220,9 +221,18 @@ if(location.hash==='#buy')setTimeout(ordOpen,300);
 <section class="sec" id="zapyt"><h2>ДІЗНАТИСЯ ЦІНУ HIT-12L-G3S</h2>
 <form class="lead-form" action="https://formsubmit.co/biuro@ag-k.eu" method="POST">
 <input type="hidden" name="_subject" value="Запит з сайту: Hoymiles HIT-12L-G3S"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="Товар" value="Hoymiles HIT-12L-G3S"><input type="hidden" name="_next" value="https://es.ag-k.eu/product/hit-12l-g3s"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="Товар" value="Hoymiles HIT-12L-G3S"><input type="hidden" name="_next" value="https://es.ag-k.eu/dyakuyu"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <input class="inp" name="Ім'я" placeholder="Ваше ім'я" required><input class="inp" name="Телефон" type="tel" placeholder="Телефон / Telegram" required>
 <input class="inp" name="Коментар" placeholder="Кількість, місто, питання"><button class="btn b-red" type="submit">Надіслати запит</button>
+</form></section>
+<section class="sec opt" id="opt"><h2>ОПТОВА ЦІНА ДЛЯ ІНСТАЛЯТОРІВ І ДИЛЕРІВ</h2>
+<p class="note" style="margin:0 0 12px">Монтуєте системи або купуєте партією? Надішліть запит — підготуємо індивідуальну ціну на HIT-12L-G3S з урахуванням обсягу, а також комплект під ваш проєкт.</p>
+<form class="lead-form" id="optForm" action="https://formsubmit.co/biuro@ag-k.eu" method="POST">
+<input type="hidden" name="_subject" value="ОПТ / спецціна: Hoymiles HIT-12L-G3S"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="Товар" value="Hoymiles HIT-12L-G3S"><input type="hidden" name="Тип запиту" value="Спеціальна ціна (інсталятор / опт)"><input type="hidden" name="_next" value="https://es.ag-k.eu/dyakuyu"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<select class="inp" name="Хто ви" required><option value="">Хто ви?</option><option>Інсталятор / монтажна компанія</option><option>Дилер / магазин</option><option>Оптовий покупець</option><option>ОСББ / бізнес — проєкт</option></select>
+<input class="inp" name="Компанія" placeholder="Компанія або ФОП"><input class="inp" name="Ім'я" placeholder="Ваше ім'я" required><input class="inp" name="Телефон" type="tel" placeholder="Телефон / Telegram" required>
+<input class="inp" name="Кількість" placeholder="Кількість, шт. / обсяг на рік"><button class="btn b-red" type="submit">Отримати спецціну</button>
 </form></section>
 </main>
 <footer class="ftr"><div class="wrap"><span><b style="color:#03953F;letter-spacing:.06em">AG&amp;K ENERGY SOLUTIONS</b> · © 2016-2026 AG&amp;K</span>
@@ -250,8 +260,8 @@ var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.o
 [].forEach.call(document.querySelectorAll('form[action*="formsubmit"]'),function(f){f.addEventListener('submit',function(){
  var isOrder=f.id==='ordForm',val=0,cur='UAH',items=[];
  if(isOrder){[].forEach.call(f.querySelectorAll('#ordMain,.ord-extra.on'),function(el){var q=+(el.querySelector('.qty input')||{}).value||1,p=+el.dataset.price||0;cur=el.dataset.cur||cur;val+=p*q;items.push({item_name:el.dataset.name,price:p,quantity:q})})}
- ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.classList.contains('osbb-form')?'osbb':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
- fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.classList.contains('osbb-form')?'osbb':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
+ ev('generate_lead',{form_type:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.id==='optForm'?'wholesale':f.classList.contains('osbb-form')?'osbb':'price_request'),currency:cur,value:val,items:items,transport_type:'beacon'});
+ fb('Lead',{currency:cur,value:val,content_name:isOrder?'order':(f.id==='leadform'?'home_contact':f.id==='calcForm'?'calculator':f.id==='cbForm'?'callback':f.id==='optForm'?'wholesale':f.classList.contains('osbb-form')?'osbb':'price_request'),contents:items.map(function(i){return {id:i.item_name,quantity:i.quantity}}),num_items:items.length});
 })});
 })();</script>
 <!-- /GA4-BODY -->
