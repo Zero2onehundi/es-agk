@@ -203,7 +203,7 @@ fbq('consent',_c==='granted'?'grant':'revoke');fbq('init','1153561587257256');fb
 
 <script>
 var ST={ {% for x in site.data.stock.items %}"{{ x.slug }}":{p:{{ x.price | default: 0 }},c:"{{ x.currency | default: 'UAH' }}",s:"{{ x.status }}"}{% unless forloop.last %},{% endunless %}{% endfor %} };
-var NM={"his-3l-g3": "Hoymiles HIS-3L-G3", "his-3-6l-g3": "Hoymiles HIS-3.6L-G3", "his-4-6l-g3": "Hoymiles HIS-4.6L-G3", "his-5l-g3": "Hoymiles HIS-5L-G3", "his-6l-g3": "Hoymiles HIS-6L-G3", "his-8l-g3": "Hoymiles HIS-8L-G3", "hit-5l-g3": "Hoymiles HIT-5L-G3", "hit-6l-g3": "Hoymiles HIT-6L-G3", "hit-8l-g3": "Hoymiles HIT-8L-G3", "hit-10l-g3": "Hoymiles HIT-10L-G3", "hit-12l-g3": "Hoymiles HIT-12L-G3", "hit-15l-g3": "Hoymiles HIT-15L-G3", "hit-17l-g3": "Hoymiles HIT-17L-G3", "hit-20l-g3": "Hoymiles HIT-20L-G3", "feb-powerx-w5": "FEB PowerX W5", "feb-powerx-w16": "FEB PowerX W16", "hibattery-1920-ac": "Hoymiles HiBattery 1920 AC", "hibattery-4020-ac": "Hoymiles HiBattery HB-4020-AC", "hibattery-4020-s": "Hoymiles HiBattery HB-4020-S", "hoyultra-128d": "Hoymiles HoyUltra 128D", "hoyultra-261a-125kw": "Hoymiles HoyUltra 261A HESS-261-2h", "hoymiles-vas-7-g2": "Hoymiles VAS-7-G2", "hoymiles-vat-11-g2": "Hoymiles VAT-11-G2"},PH={"his-3l-g3": "hisg-1.jpg", "his-3-6l-g3": "hisg-1.jpg", "his-4-6l-g3": "hisg-1.jpg", "his-5l-g3": "hisg-1.jpg", "his-6l-g3": "hisg-1.jpg", "his-8l-g3": "hisg-1.jpg", "hit-5l-g3": "hitg-1.jpg", "hit-6l-g3": "hitg-1.jpg", "hit-8l-g3": "hitg-1.jpg", "hit-10l-g3": "hitg-1.jpg", "hit-12l-g3": "hitg-1.jpg", "hit-15l-g3": "hitg-1.jpg", "hit-17l-g3": "hitg-1.jpg", "hit-20l-g3": "hitg-1.jpg", "feb-powerx-w5": "w5.jpg", "feb-powerx-w16": "w16.jpg", "hibattery-1920-ac": "hb1920-1.jpg", "hibattery-4020-ac": "hbac-1.jpg", "hibattery-4020-s": "hbx-2.jpg", "hoyultra-128d": "hoy128.jpg", "hoyultra-261a-125kw": "hoy-1.jpg", "hoymiles-vas-7-g2": "vat.jpg", "hoymiles-vat-11-g2": "vat.jpg"};
+var NM={"his-5l-g3": "Hoymiles HIS-5L-G3", "his-6l-g3": "Hoymiles HIS-6L-G3", "hit-5l-g3": "Hoymiles HIT-5L-G3", "hit-6l-g3": "Hoymiles HIT-6L-G3", "hit-8l-g3": "Hoymiles HIT-8L-G3", "hit-10l-g3": "Hoymiles HIT-10L-G3", "hit-12l-g3": "Hoymiles HIT-12L-G3", "hit-15l-g3": "Hoymiles HIT-15L-G3", "hit-17l-g3": "Hoymiles HIT-17L-G3", "hit-20l-g3": "Hoymiles HIT-20L-G3", "feb-powerx-w5": "FEB PowerX W5", "feb-powerx-w16": "FEB PowerX W16", "hibattery-1920-ac": "Hoymiles HiBattery 1920 AC", "hibattery-4020-ac": "Hoymiles HiBattery HB-4020-AC", "hibattery-4020-s": "Hoymiles HiBattery HB-4020-S", "hoyultra-261a-125kw": "Hoymiles HoyUltra 261A HESS-261-2h", "hoymiles-vas-7-g2": "Hoymiles VAS-7-G2", "hoymiles-vat-11-g2": "Hoymiles VAT-11-G2"},PH={"his-5l-g3": "hisg-1.jpg", "his-6l-g3": "hisg-1.jpg", "hit-5l-g3": "hitg-1.jpg", "hit-6l-g3": "hitg-1.jpg", "hit-8l-g3": "hitg-1.jpg", "hit-10l-g3": "hitg-1.jpg", "hit-12l-g3": "hitg-1.jpg", "hit-15l-g3": "hitg-1.jpg", "hit-17l-g3": "hitg-1.jpg", "hit-20l-g3": "hitg-1.jpg", "feb-powerx-w5": "w5.jpg", "feb-powerx-w16": "w16.jpg", "hibattery-1920-ac": "hb1920-1.jpg", "hibattery-4020-ac": "hbac-1.jpg", "hibattery-4020-s": "hbx-2.jpg", "hoyultra-261a-125kw": "hoy-1.jpg", "hoymiles-vas-7-g2": "vat.jpg", "hoymiles-vat-11-g2": "vat.jpg"};
 // id, group, name, W, hours/day, surge factor, kind (c=continuous, i=intermittent), backup default, note
 var A=[
 ['led','Базове','Світлодіодні лампи',10,5,1,'c',1,''],
@@ -255,7 +255,7 @@ var T=[
 ['lift','Під\u2019їзд / ліфт (ОСББ)','ліфт, насоси, світло в під\u2019їзді',9,{led:9,lift:1,liftf:0,boost:1,itp:0,intercom:1,router:1}]
 ];
 var DAY={itp:1,intercom:1,router:1,fridge:1,freezer:1,cams:1,gasboiler:1,circ:1,server:1,showcase:1};
-var INV1=[[3,'his-3l-g3',75],[3.6,'his-3-6l-g3',90],[4.6,'his-4-6l-g3',115],[5,'his-5l-g3',120],[6,'his-6l-g3',135],[8,'his-8l-g3',140]];
+var INV1=[[5,'his-5l-g3',120],[6,'his-6l-g3',135]];
 var INV3=[[5,'hit-5l-g3',125],[6,'hit-6l-g3',150],[8,'hit-8l-g3',160],[10,'hit-10l-g3',210],[12,'hit-12l-g3',240],[15,'hit-15l-g3',300],[17,'hit-17l-g3',300],[20,'hit-20l-g3',300]];
 var BAT=[['feb-powerx-w5',5.12,100],['feb-powerx-w16',16.07,157]];
 var $=function(i){return document.getElementById(i)},S={type:'flat',all:false,row:{}},used=false;
@@ -304,8 +304,8 @@ function calc(){
  else if(three){search:for(n=1;n<=4;n++)for(var k=0;k<INV3.length;k++)if(INV3[k][0]*n>=need&&INV3[k][0]*n/3>=maxOne/1000*1.05){inv=INV3[k];break search}
   if(!inv){inv=INV3[INV3.length-1];n=4}}
  else{for(n=1;n<=3;n++){inv=pick(INV1,need,n);if(inv)break}if(!inv){inv=INV1[INV1.length-1];n=3}}
- if(commercial){kit.push({s:'hoyultra-128d',q:1,d:'комерційна система: 128 кВт·год / 50 кВт'});
-  warn.push('Навантаження й ємність — рівня комерційного об\u2019єкта. Підберемо систему HoyUltra (128–261 кВт·год) за індивідуальним розрахунком.')}
+ if(commercial){kit.push({s:'hoyultra-261a-125kw',q:1,d:'комерційна система: 261 кВт·год / 125 кВт'});
+  warn.push('Навантаження й ємність — рівня комерційного об\u2019єкта. Підберемо систему HoyUltra (261 кВт·год) за індивідуальним розрахунком.')}
  else{
   var invKw=inv[0]*n,batP=Math.min(P,inv[2]*51.2*n)/1000,best=null;
   BAT.forEach(function(b){var k=Math.max(1,Math.ceil(Enom/b[1]),Math.ceil(batP/(b[2]*51.2/1000)));if(k>8*n)return;

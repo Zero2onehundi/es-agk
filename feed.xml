@@ -4,97 +4,7 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
-<title>AG&amp;K Energy Solutions</title><link>https://es.ag-k.eu/</link><description>Інвертори, акумулятори та накопичувачі енергії</description>{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-3l-g3s</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-3L-G3S — 3 кВт, однофазний, з дисплеєм</g:title>
-<g:description>Hoymiles HIS-3L-G3S — однофазний гібридний інвертор третього покоління номінальною потужністю 3 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для квартири, дачі або невеликого будинку, де під час відключень треба живити холодильник, світло, роутер, котел і техніку. На резервний вихід інвертор видає 3000 Вт тривало та до 6000 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-3l-g3s</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/his-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-3L-G3S</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-3l-g3</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-3L-G3 — 3 кВт, однофазний, без дисплея</g:title>
-<g:description>Hoymiles HIS-3L-G3 — однофазний гібридний інвертор третього покоління номінальною потужністю 3 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для квартири, дачі або невеликого будинку, де під час відключень треба живити холодильник, світло, роутер, котел і техніку. На резервний вихід інвертор видає 3000 Вт тривало та до 6000 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-3l-g3</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hisg-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-3L-G3</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-3-6l-g3s</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-3.6L-G3S — 3,6 кВт, однофазний, з дисплеєм</g:title>
-<g:description>Hoymiles HIS-3.6L-G3S — однофазний гібридний інвертор третього покоління номінальною потужністю 3,6 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для квартири, дачі або невеликого будинку, де під час відключень треба живити холодильник, світло, роутер, котел і техніку. На резервний вихід інвертор видає 3680 Вт тривало та до 7360 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-3-6l-g3s</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/his-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-3.6L-G3S</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-3-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-3-6l-g3</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-3.6L-G3 — 3,6 кВт, однофазний, без дисплея</g:title>
-<g:description>Hoymiles HIS-3.6L-G3 — однофазний гібридний інвертор третього покоління номінальною потужністю 3,6 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для квартири, дачі або невеликого будинку, де під час відключень треба живити холодильник, світло, роутер, котел і техніку. На резервний вихід інвертор видає 3680 Вт тривало та до 7360 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-3-6l-g3</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hisg-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-3.6L-G3</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-4-6l-g3s</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-4.6L-G3S — 4,6 кВт, однофазний, з дисплеєм</g:title>
-<g:description>Hoymiles HIS-4.6L-G3S — однофазний гібридний інвертор третього покоління номінальною потужністю 4,6 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для приватного будинку середньої площі: холодильник, освітлення, насос, котел, кухонна техніка й побутові прилади одночасно. На резервний вихід інвертор видає 4600 Вт тривало та до 9200 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-4-6l-g3s</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/his-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-4.6L-G3S</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-4-6l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-4-6l-g3</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-4.6L-G3 — 4,6 кВт, однофазний, без дисплея</g:title>
-<g:description>Hoymiles HIS-4.6L-G3 — однофазний гібридний інвертор третього покоління номінальною потужністю 4,6 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для приватного будинку середньої площі: холодильник, освітлення, насос, котел, кухонна техніка й побутові прилади одночасно. На резервний вихід інвертор видає 4600 Вт тривало та до 9200 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-4-6l-g3</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hisg-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-4.6L-G3</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
+<title>AG&amp;K Energy Solutions</title><link>https://es.ag-k.eu/</link><description>Інвертори, акумулятори та накопичувачі енергії</description>{% assign s = site.data.stock.items | where: 'slug', 'his-5l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>his-5l-g3s</g:id>
 <g:title>Гібридний інвертор Hoymiles HIS-5L-G3S — 5 кВт, однофазний, з дисплеєм</g:title>
@@ -151,36 +61,6 @@ sitemap: false
 <g:condition>new</g:condition>
 <g:product_type>Гібридні інвертори</g:product_type>
 <g:shipping_weight>19 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3s' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-8l-g3s</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-8L-G3S — 8 кВт, однофазний, з дисплеєм</g:title>
-<g:description>Hoymiles HIS-8L-G3S — однофазний гібридний інвертор третього покоління номінальною потужністю 8 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для великого будинку з однофазним вводом, де одночасно працюють бойлер, насос, кондиціонер, кухонна техніка й інші потужні споживачі. На резервний вихід інвертор видає 8000 Вт тривало та до 16000 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-8l-g3s</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/his-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-8L-G3S</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>22 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'his-8l-g3' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>his-8l-g3</g:id>
-<g:title>Гібридний інвертор Hoymiles HIS-8L-G3 — 8 кВт, однофазний, без дисплея</g:title>
-<g:description>Hoymiles HIS-8L-G3 — однофазний гібридний інвертор третього покоління номінальною потужністю 8 кВт. Він одночасно працює з мережею, сонячними панелями та акумуляторною батареєю 48 В і за відключення світла переходить на резервне живлення за 0 мс — техніка та котел навіть не помічають перемикання. Ця модель підходить для великого будинку з однофазним вводом, де одночасно працюють бойлер, насос, кондиціонер, кухонна техніка й інші потужні споживачі. На резервний вихід інвертор видає 8000 Вт тривало та до 16000 ВА короткочасно (10 с) — цього вистачає для пуску насоса чи холодильника.</g:description>
-<g:link>https://es.ag-k.eu/product/his-8l-g3</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hisg-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hisg-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/his-4.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HIS-8L-G3</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Гібридні інвертори</g:product_type>
-<g:shipping_weight>22 kg</g:shipping_weight>
 <g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>200 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
@@ -679,36 +559,6 @@ sitemap: false
 <g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>135 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-100kw' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>hoyultra-261a-100kw</g:id>
-<g:title>Hoymiles HoyUltra 261A (HESS-261-2h(99)) — 261 кВт·год / 99,9 кВт</g:title>
-<g:description>Hoymiles HoyUltra 261A (HESS-261-2h(99)) — комерційно-промислова система накопичення енергії «все в одному»: батарея 261 кВт·год, перетворювач потужністю 99,9 кВт, EMS, система охолодження та пожежогасіння в одній шафі. Рідинне охолодження батареї та перетворювача дозволяє працювати на повній потужності без зниження навіть при +50 °C. Система підтримує 100% небаланс фаз, автономний режим і роботу разом із сонячною станцією та генератором.</g:description>
-<g:link>https://es.ag-k.eu/product/hoyultra-261a-100kw</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hoy-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-5.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-6.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HoyUltra 261A HESS-261-2h(99)</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Для бізнесу</g:product_type>
-<g:shipping_weight>3081 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>49296 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw-124' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>hoyultra-261a-125kw-124</g:id>
-<g:title>Hoymiles HoyUltra 261A (HESS-261-2h(124)) — 261 кВт·год / 124,9 кВт</g:title>
-<g:description>Hoymiles HoyUltra 261A (HESS-261-2h(124)) — комерційно-промислова система накопичення енергії «все в одному»: батарея 261 кВт·год, перетворювач потужністю 124,9 кВт, EMS, система охолодження та пожежогасіння в одній шафі. Рідинне охолодження батареї та перетворювача дозволяє працювати на повній потужності без зниження навіть при +50 °C. Система підтримує 100% небаланс фаз, автономний режим і роботу разом із сонячною станцією та генератором.</g:description>
-<g:link>https://es.ag-k.eu/product/hoyultra-261a-125kw-124</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hoy-1.jpg</g:image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-2.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-3.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-4.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-5.jpg</g:additional_image_link><g:additional_image_link>https://es.ag-k.eu/product/img/hoy-6.jpg</g:additional_image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HoyUltra 261A HESS-261-2h(124)</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Для бізнесу</g:product_type>
-<g:shipping_weight>3081 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>49296 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
 </item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-261a-125kw' | first %}{% if s.price and s.currency != 'EUR' %}
 <item>
 <g:id>hoyultra-261a-125kw</g:id>
@@ -737,36 +587,6 @@ sitemap: false
 <g:product_type>Для бізнесу</g:product_type>
 <g:shipping_weight>386 kg</g:shipping_weight>
 <g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>6176 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoymiles-sts-692' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>hoymiles-sts-692</g:id>
-<g:title>Шафа комутації Hoymiles STS HU-02-STS-692-04B — 1000 А, 692,8 кВА</g:title>
-<g:description>Шафа комутації Hoymiles HU-02-STS-692-04B — ключовий вузол комерційної системи накопичення: вона перемикає об&#x27;єкт між мережею та автономним живленням від батареї за ≤ 20 мс, тож критичні навантаження не помічають відключення. Номінальний струм 1000 А і потужність 692,8 кВА при 400 В. Шафа приймає кілька джерел — сонячні інвертори, системи накопичення HoyUltra та дизель-генератор — і координує їхню спільну роботу.</g:description>
-<g:link>https://es.ag-k.eu/product/hoymiles-sts-692</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/sts.jpg</g:image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HU-02-STS-692-04B</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Для бізнесу</g:product_type>
-<g:shipping_weight>386 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>6176 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
-<g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
-{% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
-</item>{% endif %}{% assign s = site.data.stock.items | where: 'slug', 'hoyultra-128d' | first %}{% if s.price and s.currency != 'EUR' %}
-<item>
-<g:id>hoyultra-128d</g:id>
-<g:title>Hoymiles HoyUltra 128D — гібридна система 128 кВт·год / 50 кВт</g:title>
-<g:description>Hoymiles HoyUltra 128D — гібридна система накопичення енергії «все в одному» для бізнесу: батарея 128 кВт·год, гібридний інвертор 50 кВт з входом для сонячних панелей до 100 кВт, система керування й рідинне охолодження в одній шафі. На відміну від HoyUltra 261A, у 128D уже вбудовано сонячний інвертор на 4 MPPT, тож сонячні панелі підключаються напряму до шафи — окремий мережевий інвертор не потрібен. Під час відключень система переходить на резерв менш ніж за 10 мс і тримає 50 кВА тривало та до 60 кВА протягом 2 хвилин.</g:description>
-<g:link>https://es.ag-k.eu/product/hoyultra-128d</g:link>
-<g:image_link>https://es.ag-k.eu/product/img/hoy128.jpg</g:image_link>
-<g:brand>Hoymiles</g:brand>
-<g:mpn>HoyUltra 128D (HESS-128-2h)</g:mpn>
-<g:condition>new</g:condition>
-<g:product_type>Для бізнесу</g:product_type>
-<g:shipping_weight>1761 kg</g:shipping_weight>
-<g:shipping><g:country>UA</g:country><g:service>Нова Пошта (відділення)</g:service><g:price>28176 UAH</g:price><g:min_handling_time>0</g:min_handling_time><g:max_handling_time>3</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>3</g:max_transit_time></g:shipping>
 <g:price>{{ s.price }} {% if s.currency == 'EUR' %}EUR{% else %}UAH{% endif %}</g:price>
 {% if s.status == 'ua' or s.status == 'fast' %}<g:availability>in_stock</g:availability>{% else %}<g:availability>backorder</g:availability><g:availability_date>{{ site.time | date: '%s' | plus: 1209600 | date: '%Y-%m-%dT%H:%M%z' }}</g:availability_date>{% endif %}
 </item>{% endif %}

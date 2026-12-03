@@ -19,18 +19,10 @@
 - [Доставка, оплата, повернення](https://es.ag-k.eu/umovy)
 
 ## Гібридні інвертори
-- [Hoymiles HIS-3L-G3S](https://es.ag-k.eu/product/his-3l-g3s): 3 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
-- [Hoymiles HIS-3L-G3](https://es.ag-k.eu/product/his-3l-g3): 3 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
-- [Hoymiles HIS-3.6L-G3S](https://es.ag-k.eu/product/his-3-6l-g3s): 3,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
-- [Hoymiles HIS-3.6L-G3](https://es.ag-k.eu/product/his-3-6l-g3): 3,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
-- [Hoymiles HIS-4.6L-G3S](https://es.ag-k.eu/product/his-4-6l-g3s): 4,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
-- [Hoymiles HIS-4.6L-G3](https://es.ag-k.eu/product/his-4-6l-g3): 4,6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
 - [Hoymiles HIS-5L-G3S](https://es.ag-k.eu/product/his-5l-g3s): 5 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
 - [Hoymiles HIS-5L-G3](https://es.ag-k.eu/product/his-5l-g3): 5 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
 - [Hoymiles HIS-6L-G3S](https://es.ag-k.eu/product/his-6l-g3s): 6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
 - [Hoymiles HIS-6L-G3](https://es.ag-k.eu/product/his-6l-g3): 6 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
-- [Hoymiles HIS-8L-G3S](https://es.ag-k.eu/product/his-8l-g3s): 8 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, з дисплеєм
-- [Hoymiles HIS-8L-G3](https://es.ag-k.eu/product/his-8l-g3): 8 кВт, 1 фаза, 2 MPPT, перемикання 0 мс, без дисплея
 - [Hoymiles HIT-5L-G3S](https://es.ag-k.eu/product/hit-5l-g3s): 5 кВт, 3 фази, 2 MPPT, резерв < 10 мс, з дисплеєм
 - [Hoymiles HIT-5L-G3](https://es.ag-k.eu/product/hit-5l-g3): 5 кВт, 3 фази, 2 MPPT, резерв < 10 мс, без дисплея
 - [Hoymiles HIT-6L-G3S](https://es.ag-k.eu/product/hit-6l-g3s): 6 кВт, 3 фази, 2 MPPT, резерв < 10 мс, з дисплеєм
@@ -74,9 +66,5 @@
 - [Hoymiles VAT-22-G2](https://es.ag-k.eu/product/hoymiles-vat-22-g2): 22 кВт, 3 фази, кабель Type 2 5 м
 
 ## Для бізнесу
-- [Hoymiles HoyUltra 261A HESS-261-2h(99)](https://es.ag-k.eu/product/hoyultra-261a-100kw): 261 кВт·год, 99,9 кВт, рідинне охолодження
-- [Hoymiles HoyUltra 261A HESS-261-2h(124)](https://es.ag-k.eu/product/hoyultra-261a-125kw-124): 261 кВт·год, 124,9 кВт, рідинне охолодження
 - [Hoymiles HoyUltra 261A HESS-261-2h](https://es.ag-k.eu/product/hoyultra-261a-125kw): 261 кВт·год, 125 кВт, рідинне охолодження
 - [Шафа комутації Hoymiles HU-02-STS-436-02B](https://es.ag-k.eu/product/hoymiles-sts-436): 630 А, 436,5 кВА, перемикання ≤ 20 мс
-- [Шафа комутації Hoymiles HU-02-STS-692-04B](https://es.ag-k.eu/product/hoymiles-sts-692): 1000 А, 692,8 кВА, перемикання ≤ 20 мс
-- [Hoymiles HoyUltra 128D](https://es.ag-k.eu/product/hoyultra-128d): 128 кВт·год, 50 кВт, вхід PV 100 кВт, рідинне охолодження
