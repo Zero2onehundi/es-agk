@@ -138,13 +138,13 @@ items:
   - name: Hoymiles HIT-17L-G3S
     status: order
     qty: 0
-    price: 100900
+    price: 98000
     currency: UAH
     slug: hit-17l-g3s
   - name: Hoymiles HIT-17L-G3
     status: order
     qty: 0
-    price: 95990
+    price: 93090
     currency: UAH
     slug: hit-17l-g3
   - name: Hoymiles HIT-20L-G3S
