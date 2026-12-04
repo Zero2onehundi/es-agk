@@ -171,11 +171,18 @@ items:
     price: 96000
     currency: UAH
     slug: feb-powerx-w16
-  - name: FEB HV5120-S1 + HVBOX-S1
+  - name: FEB HV5120-S1 (модуль, без BMS)
     status: order
     qty: 0
+    price: 40580
     currency: UAH
     slug: feb-hv5120-s1
+  - name: FEB HVBOX-S1 (BMS + основа)
+    status: order
+    qty: 0
+    price: 29590
+    currency: UAH
+    slug: feb-hvbox-s1
   - name: Hoymiles HMS-600W-2T
     status: order
     qty: 0
