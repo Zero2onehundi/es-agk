@@ -260,4 +260,15 @@ var bb=document.querySelector('.btn-buy');if(bb&&window.ordOpen){var _o=window.o
 })});
 })();</script>
 <!-- /GA4-BODY -->
+<!-- AI-CHAT -->
+<style>
+.ai-chat-fab{position:fixed;left:16px;bottom:16px;z-index:998;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;background:#0F3D2E;color:#F4F7F2;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.28);font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-decoration:none;transition:transform .15s}
+.ai-chat-fab:hover{transform:translateY(-2px)}
+.ai-chat-fab .ai-ico{width:36px;height:36px;border-radius:50%;background:#F4F7F2;color:#0F3D2E;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ai-chat-fab small{display:block;font-weight:400;font-size:11px;opacity:.8}
+@media (max-width:900px){.ai-chat-fab{padding:8px 12px 8px 8px;font-size:13px}.ai-chat-fab small{display:none}.ai-chat-fab .ai-ico{width:32px;height:32px;font-size:16px}}
+@media print{.ai-chat-fab{display:none}}
+</style>
+<a class="ai-chat-fab" href="https://chatgpt.com/b/ag-k-ltd" target="_blank" rel="noopener" aria-label="Запитати AI-консультанта AG&amp;K в ChatGPT" onclick="try{gtag('event','ai_agent_click',{link_url:this.href})}catch(e){}"><span class="ai-ico" aria-hidden="true">💬</span><span>AI-консультант<small>відкриється в ChatGPT</small></span></a>
+<!-- /AI-CHAT -->
 </body></html>
