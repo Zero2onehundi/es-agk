@@ -196,7 +196,7 @@ items:
   - name: Hoymiles HMS-800W-2T
     status: order
     qty: 0
-    price: 5600
+    price: 6150
     currency: UAH
     slug: hms-800w-2t
   - name: Hoymiles HMS-900W-2T
