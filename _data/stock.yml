@@ -66,85 +66,85 @@ items:
   - name: Hoymiles HIT-5L-G3S
     status: order
     qty: 0
-    price: 68270
+    price: 66700
     currency: UAH
     slug: hit-5l-g3s
   - name: Hoymiles HIT-5L-G3
     status: order
     qty: 0
-    price: 63360
+    price: 61900
     currency: UAH
     slug: hit-5l-g3
   - name: Hoymiles HIT-6L-G3S
     status: order
     qty: 0
-    price: 70250
+    price: 68640
     currency: UAH
     slug: hit-6l-g3s
   - name: Hoymiles HIT-6L-G3
     status: order
     qty: 0
-    price: 65340
+    price: 63840
     currency: UAH
     slug: hit-6l-g3
   - name: Hoymiles HIT-8L-G3S
     status: order
     qty: 0
-    price: 71690
+    price: 70050
     currency: UAH
     slug: hit-8l-g3s
   - name: Hoymiles HIT-8L-G3
     status: order
     qty: 0
-    price: 66780
+    price: 65250
     currency: UAH
     slug: hit-8l-g3
   - name: Hoymiles HIT-10L-G3S
     status: order
     qty: 0
-    price: 78680
+    price: 76880
     currency: UAH
     slug: hit-10l-g3s
   - name: Hoymiles HIT-10L-G3
     status: order
     qty: 0
-    price: 73770
+    price: 72080
     currency: UAH
     slug: hit-10l-g3
   - name: Hoymiles HIT-12L-G3S
     status: order
     qty: 0
-    price: 81350
+    price: 79480
     currency: UAH
     slug: hit-12l-g3s
   - name: Hoymiles HIT-12L-G3
     status: order
     qty: 0
-    price: 76440
+    price: 74680
     currency: UAH
     slug: hit-12l-g3
   - name: Hoymiles HIT-15L-G3S
     status: order
     qty: 0
-    price: 97930
+    price: 95690
     currency: UAH
     slug: hit-15l-g3s
   - name: Hoymiles HIT-15L-G3
     status: order
     qty: 0
-    price: 93020
+    price: 90890
     currency: UAH
     slug: hit-15l-g3
   - name: Hoymiles HIT-17L-G3S
     status: order
     qty: 0
-    price: 98000
+    price: 95790
     currency: UAH
     slug: hit-17l-g3s
   - name: Hoymiles HIT-17L-G3
     status: order
     qty: 0
-    price: 93090
+    price: 90990
     currency: UAH
     slug: hit-17l-g3
   - name: Hoymiles HIT-20L-G3S
@@ -196,7 +196,7 @@ items:
   - name: Hoymiles HMS-800W-2T
     status: order
     qty: 0
-    price: 6180
+    price: 5470
     currency: UAH
     slug: hms-800w-2t
   - name: Hoymiles HMS-900W-2T
